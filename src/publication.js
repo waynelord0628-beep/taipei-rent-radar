@@ -4,5 +4,5 @@ export function publicationLabel(item) {
   const published=publicationDate(item.publishedAt);
   if(published)return `發布：${published}`;
   const first=publicationDate(item.firstSeen);
-  return `發布：原文未提供${first?` · 首次收錄：${first}`:''}`;
+  return `發布：尚未取得${first?` · 首次收錄：${first}`:''}`;
 }

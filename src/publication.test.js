@@ -7,6 +7,6 @@ test('source time uses Taipei including year',()=>{
 });
 test('unknown publication is never relabelled first seen',()=>{
  const text=publicationLabel({firstSeen:'2026-11-01T18:30:00Z'});
- assert.match(text,/發布：原文未提供/);assert.match(text,/首次收錄/);
+ assert.match(text,/發布：尚未取得/);assert.match(text,/首次收錄/);
  assert.equal(publicationDate('bad'),null);
 });
