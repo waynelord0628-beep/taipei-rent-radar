@@ -1,5 +1,6 @@
 import { assess } from './data.js';
 import {lifecycle} from './lifecycle.js';
+import {attachNearbyAds} from './nearbyAds.js';
 
 export const fieldLabels = {district:'行政區',street:'路段',kind:'房型',rent:'租金',managementFee:'管理費',extraFee:'其他費用',water:'水費',electric:'電費',subsidy:'租補',stationText:'捷運資訊',unavailable:'出租狀態',ambiguousPrice:'價格待確認',availabilityStatus:'刊登讀取狀態',washingMachine:'洗衣機',rooftopAddition:'頂樓加蓋',knownMonthlyCost:'已知固定月費合計',fixedFeesStatus:'費用完整度'};
 const known = value => value != null && value !== '' && value !== '待確認';
@@ -25,7 +26,7 @@ export function buildHomes(listings) {
   });
   const groups=new Map();
   listings.forEach((item,i)=>{const root=find(i);if(!groups.has(root))groups.set(root,[]);groups.get(root).push(item);});
-  return [...groups.values()].map(members=>{
+  return attachNearbyAds([...groups.values()].map(members=>{
     const oldest=[...members].sort((a,b)=>time(a.firstSeen)-time(b.firstSeen)||a.id.localeCompare(b.id));
     const primary=[...members].sort((a,b)=>time(b.lastSeen)-time(a.lastSeen)||a.id.localeCompare(b.id))[0];
     const conflicts=conflictFields.filter(k=>new Set(members.map(x=>x[k]).filter(known)).size>1);
@@ -37,7 +38,7 @@ export function buildHomes(listings) {
       // An explicit rented signal is never hidden by a newer unmarked post.
       unavailable:members.some(x=>x.unavailable),ambiguousPrice:members.some(x=>x.ambiguousPrice),
       mergeReason:evidence.includes('same_591_listing')?'連至同一591物件':evidence.includes('same_ad_except_price')?'完整刊登內容相同，僅標示價格可不同':'相同完整貼文'};
-  });
+  }));
 }
 
 export function assessHome(home, filters) {
