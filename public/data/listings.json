@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T07:01:46.951877+00:00",
+  "generatedAt": "2026-12-17T07:11:38.329032+00:00",
   "historyTrackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
-  "lastCollectedAt": "2026-12-17T07:00:55.506708+00:00",
+  "lastCollectedAt": "2026-12-17T07:10:49.095592+00:00",
   "totalCollected": 10245,
   "sources": [
     {
@@ -103,8 +103,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363270+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363270+00:00",
+        "checkedAt": "2026-12-17T07:10:21.700083+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.700083+00:00",
         "lastDetailAt": "2026-12-17T06:48:06.326145+00:00",
         "method": "search"
       },
@@ -3549,8 +3549,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363125+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363125+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699981+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699981+00:00",
         "lastDetailAt": "2026-12-17T06:30:54.498170+00:00",
         "method": "search"
       },
@@ -6849,7 +6849,7 @@
     },
     {
       "id": "79c7b30786dac8df",
-      "contentFingerprint": "8f7c96007235aafc15199ca729f608171df800e85f007ec5ba3fc506af37e933",
+      "contentFingerprint": "ae274da92daeb18483f6f1500716ed6816c7e9e828c7690de6ba7ec0c35a69e3",
       "url": "https://rent.591.com.tw/17427649",
       "sourceId": "591",
       "sourceName": "591",
@@ -6857,14 +6857,14 @@
       "district": "中山區",
       "street": "中山北路二段",
       "kind": "獨立套房",
-      "rent": 17500,
+      "rent": 17000,
       "managementFee": 800,
-      "rentMin": 17500,
-      "rentMax": 17500,
+      "rentMin": 17000,
+      "rentMax": 17000,
       "priceBasis": "原文租金",
       "extraFee": "來源列 800 元／月，與管理費同額，請確認是否同一筆，勿自行重複加計",
       "fixedMonthlyFees": [],
-      "knownMonthlyCost": 18300,
+      "knownMonthlyCost": 17800,
       "fixedFeesStatus": "待確認",
       "fixedFeeNotes": [
         "來源另列未拆項的額外月費，可能與已列費用重複，須確認"
@@ -6886,7 +6886,7 @@
         "雙連"
       ],
       "firstSeen": "2026-12-17T04:20:39.847647+00:00",
-      "lastSeen": "2026-12-17T06:00:37.403832+00:00",
+      "lastSeen": "2026-12-17T07:10:34.947062+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -6917,11 +6917,11 @@
       "linkedListings": [],
       "availability": {
         "status": "listed",
-        "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362716+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362716+00:00",
-        "lastDetailAt": "2026-12-17T06:00:37.403832+00:00",
-        "method": "search"
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-17T07:10:34.947062+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699476+00:00",
+        "lastDetailAt": "2026-12-17T07:10:34.947062+00:00",
+        "method": "detail"
       },
       "identityEvidence": [
         {
@@ -6930,18 +6930,35 @@
         },
         {
           "type": "same_text",
-          "key": "text:8f7c96007235aafc15199ca729f608171df800e85f007ec5ba3fc506af37e933"
+          "key": "text:ae274da92daeb18483f6f1500716ed6816c7e9e828c7690de6ba7ec0c35a69e3"
         },
         {
           "type": "same_ad_except_price",
-          "key": "ad:b5aca206ad35bf33ca2cd67898dde25b18a16e11f7337b8d70002f619647bdbb"
+          "key": "ad:8a0b0d2b0f79197f3b8cf949a062cf356b75b56819091aea2f91a6c3f38946d5"
         }
       ],
       "history": {
         "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
         "firstObservedAt": "2026-12-17T04:21:42.864334+00:00",
-        "totalEvents": 1,
+        "totalEvents": 2,
         "events": [
+          {
+            "id": 10712,
+            "time": "2026-12-17T07:11:36.435427+00:00",
+            "type": "update",
+            "changes": [
+              {
+                "field": "rent",
+                "before": 17500,
+                "after": 17000
+              },
+              {
+                "field": "knownMonthlyCost",
+                "before": 18300,
+                "after": 17800
+              }
+            ]
+          },
           {
             "id": 10633,
             "time": "2026-12-17T04:21:42.864334+00:00",
@@ -9088,8 +9105,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.360876+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.360876+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698059+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698059+00:00",
         "lastDetailAt": "2026-12-17T02:10:52.534598+00:00",
         "method": "search"
       },
@@ -13180,8 +13197,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361044+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361044+00:00",
+        "checkedAt": "2026-12-17T07:10:21.697854+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.697854+00:00",
         "lastDetailAt": "2026-12-16T16:50:51.405669+00:00",
         "method": "search"
       },
@@ -16586,8 +16603,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361708+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361708+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698348+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698348+00:00",
         "lastDetailAt": "2026-12-17T06:30:37.955139+00:00",
         "method": "search"
       },
@@ -22396,8 +22413,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363678+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363678+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699636+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699636+00:00",
         "lastDetailAt": "2026-12-16T09:58:26.472800+00:00",
         "method": "search"
       },
@@ -29793,8 +29810,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363028+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363028+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699837+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699837+00:00",
         "lastDetailAt": "2026-12-16T06:50:54.365151+00:00",
         "method": "search"
       },
@@ -32928,8 +32945,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363632+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363632+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699592+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699592+00:00",
         "lastDetailAt": "2026-12-16T05:20:49.153557+00:00",
         "method": "search"
       },
@@ -33020,8 +33037,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363731+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363731+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699677+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699677+00:00",
         "lastDetailAt": "2026-12-16T05:00:49.360644+00:00",
         "method": "search"
       },
@@ -36356,8 +36373,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362863+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362863+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699759+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699759+00:00",
         "lastDetailAt": "2026-12-17T06:20:44.600856+00:00",
         "method": "search"
       },
@@ -38081,8 +38098,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362206+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362206+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698910+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698910+00:00",
         "lastDetailAt": "2026-12-16T01:21:01.999419+00:00",
         "method": "search"
       },
@@ -50203,8 +50220,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363317+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363317+00:00",
+        "checkedAt": "2026-12-17T07:10:21.700135+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.700135+00:00",
         "lastDetailAt": "2026-12-16T16:29:55.044716+00:00",
         "method": "search"
       },
@@ -59448,8 +59465,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T01:40:27.795910+00:00",
-        "lastListedAt": "2026-12-17T01:40:27.795910+00:00",
+        "checkedAt": "2026-12-17T07:10:21.697787+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.697787+00:00",
         "lastDetailAt": "2026-12-16T09:40:50.453132+00:00",
         "method": "search"
       },
@@ -62793,8 +62810,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361253+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361253+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698265+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698265+00:00",
         "lastDetailAt": "2026-12-17T00:38:09.532770+00:00",
         "method": "search"
       },
@@ -73913,8 +73930,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362925+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362925+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699714+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699714+00:00",
         "lastDetailAt": "2026-12-16T16:40:55.728126+00:00",
         "method": "search"
       },
@@ -77810,8 +77827,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362154+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362154+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698801+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698801+00:00",
         "lastDetailAt": "2026-12-17T06:10:58.006904+00:00",
         "method": "search"
       },
@@ -80533,8 +80550,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362425+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362425+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699196+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699196+00:00",
         "lastDetailAt": "2026-12-14T10:41:04.858980+00:00",
         "method": "search"
       },
@@ -103019,8 +103036,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361659+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361659+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698494+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698494+00:00",
         "lastDetailAt": "2026-12-13T12:53:21.123938+00:00",
         "method": "search"
       },
@@ -105486,8 +105503,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361754+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361754+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699071+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699071+00:00",
         "lastDetailAt": "2026-12-17T06:47:48.659613+00:00",
         "method": "search"
       },
@@ -114301,8 +114318,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363518+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363518+00:00",
+        "checkedAt": "2026-12-17T07:10:21.700311+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.700311+00:00",
         "lastDetailAt": "2026-12-16T12:30:57.245257+00:00",
         "method": "search"
       },
@@ -114438,8 +114455,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363414+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363414+00:00",
+        "checkedAt": "2026-12-17T07:10:21.700224+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.700224+00:00",
         "lastDetailAt": "2026-12-16T09:58:24.945399+00:00",
         "method": "search"
       },
@@ -120347,11 +120364,11 @@
       "linkedListings": [],
       "availability": {
         "status": "listed",
-        "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:40.637247+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362580+00:00",
+        "reason": "本輪列表仍有刊登，可租狀態需確認",
+        "checkedAt": "2026-12-17T07:10:21.699451+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699451+00:00",
         "lastDetailAt": "2026-12-17T07:00:40.637247+00:00",
-        "method": "detail"
+        "method": "search"
       },
       "identityEvidence": [
         {
@@ -120482,8 +120499,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.360994+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.360994+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698142+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698142+00:00",
         "lastDetailAt": "2026-12-16T09:00:51.940734+00:00",
         "method": "search"
       },
@@ -137540,8 +137557,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363550+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363550+00:00",
+        "checkedAt": "2026-12-17T07:10:21.700333+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.700333+00:00",
         "lastDetailAt": "2026-12-16T10:31:00.235408+00:00",
         "method": "search"
       },
@@ -137823,8 +137840,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.360805+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.360805+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698002+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698002+00:00",
         "lastDetailAt": "2026-12-17T00:20:47.059149+00:00",
         "method": "search"
       },
@@ -153972,8 +153989,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361145+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361145+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698182+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698182+00:00",
         "lastDetailAt": "2026-12-16T18:40:58.217727+00:00",
         "method": "search"
       },
@@ -154101,8 +154118,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361627+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361627+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698408+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698408+00:00",
         "lastDetailAt": "2026-12-16T03:20:55.403432+00:00",
         "method": "search"
       },
@@ -155354,8 +155371,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361855+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361855+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698628+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698628+00:00",
         "lastDetailAt": "2026-12-16T03:47:53.300969+00:00",
         "method": "search"
       },
@@ -156136,8 +156153,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361887+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361887+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699049+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699049+00:00",
         "lastDetailAt": "2026-12-16T07:30:53.211380+00:00",
         "method": "search"
       },
@@ -156245,8 +156262,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361805+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361805+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698999+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698999+00:00",
         "lastDetailAt": "2026-12-16T11:58:15.000673+00:00",
         "method": "search"
       },
@@ -160094,12 +160111,12 @@
       "location": null,
       "linkedListings": [],
       "availability": {
-        "status": "listed",
-        "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362021+00:00",
+        "status": "page_missing",
+        "reason": "原物件頁回應404，連結待確認",
+        "checkedAt": "2026-12-17T07:10:49.095592+00:00",
         "lastListedAt": "2026-12-17T07:00:27.362021+00:00",
-        "lastDetailAt": "2026-12-09T03:20:57.232713+00:00",
-        "method": "search"
+        "lastDetailAt": "2026-12-17T07:10:49.095592+00:00",
+        "method": "detail"
       },
       "identityEvidence": [
         {
@@ -160118,8 +160135,20 @@
       "history": {
         "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
         "firstObservedAt": "2026-12-09T03:21:36.956698+00:00",
-        "totalEvents": 1,
+        "totalEvents": 2,
         "events": [
+          {
+            "id": 10713,
+            "time": "2026-12-17T07:11:36.435427+00:00",
+            "type": "update",
+            "changes": [
+              {
+                "field": "availabilityStatus",
+                "before": "listed",
+                "after": "page_missing"
+              }
+            ]
+          },
           {
             "id": 8830,
             "time": "2026-12-09T03:21:36.956698+00:00",
@@ -160344,8 +160373,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361091+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361091+00:00",
+        "checkedAt": "2026-12-17T07:10:21.697945+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.697945+00:00",
         "lastDetailAt": "2026-12-16T12:10:57.494760+00:00",
         "method": "search"
       },
@@ -163646,8 +163675,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362664+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362664+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699399+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699399+00:00",
         "lastDetailAt": "2026-12-07T15:00:53.536090+00:00",
         "method": "search"
       },
@@ -175297,8 +175326,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362978+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362978+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699796+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699796+00:00",
         "lastDetailAt": "2026-12-16T06:40:50.403255+00:00",
         "method": "search"
       },
@@ -177069,8 +177098,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362053+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362053+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698760+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698760+00:00",
         "lastDetailAt": "2026-12-16T11:40:55.825427+00:00",
         "method": "search"
       },
@@ -181384,7 +181413,7 @@
         "status": "page_missing",
         "reason": "原物件頁回應404，連結待確認",
         "checkedAt": "2026-12-15T03:20:49.214506+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361301+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698303+00:00",
         "lastDetailAt": "2026-12-15T03:20:49.214506+00:00",
         "method": "detail"
       },
@@ -190479,8 +190508,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362813+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362813+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699553+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699553+00:00",
         "lastDetailAt": "2026-12-14T20:01:03.945142+00:00",
         "method": "search"
       },
@@ -194916,8 +194945,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361365+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361365+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698536+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698536+00:00",
         "lastDetailAt": "2026-12-17T03:40:57.919065+00:00",
         "method": "search"
       },
@@ -229122,8 +229151,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363365+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363365+00:00",
+        "checkedAt": "2026-12-17T07:10:21.700182+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.700182+00:00",
         "lastDetailAt": "2026-12-16T11:00:47.458597+00:00",
         "method": "search"
       },
@@ -232929,8 +232958,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362529+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362529+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699296+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699296+00:00",
         "lastDetailAt": "2026-12-03T16:11:00.883947+00:00",
         "method": "search"
       },
@@ -242817,8 +242846,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363221+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363221+00:00",
+        "checkedAt": "2026-12-17T07:10:21.700034+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.700034+00:00",
         "lastDetailAt": "2026-12-16T18:01:03.128794+00:00",
         "method": "search"
       },
@@ -247820,8 +247849,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361577+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361577+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698669+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698669+00:00",
         "lastDetailAt": "2026-12-16T12:20:49.999721+00:00",
         "method": "search"
       },
@@ -257263,8 +257292,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361202+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361202+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698222+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698222+00:00",
         "lastDetailAt": "2026-12-17T01:20:49.509187+00:00",
         "method": "search"
       },
@@ -278442,8 +278471,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362363+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362363+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699154+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699154+00:00",
         "lastDetailAt": "2026-12-12T20:40:49.717544+00:00",
         "method": "search"
       },
@@ -280730,8 +280759,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363075+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363075+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699877+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699877+00:00",
         "lastDetailAt": "2026-12-17T05:01:00.331026+00:00",
         "method": "search"
       },
@@ -285786,8 +285815,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362295+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362295+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699112+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699112+00:00",
         "lastDetailAt": "2026-12-15T10:50:58.147945+00:00",
         "method": "search"
       },
@@ -287744,8 +287773,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.360347+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.360347+00:00",
+        "checkedAt": "2026-12-17T07:10:21.697291+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.697291+00:00",
         "lastDetailAt": "2026-12-01T06:21:04.142590+00:00",
         "method": "search"
       },
@@ -310013,8 +310042,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.360941+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.360941+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698100+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698100+00:00",
         "lastDetailAt": "2026-12-16T23:40:56.603333+00:00",
         "method": "search"
       },
@@ -338200,8 +338229,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361528+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361528+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698582+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698582+00:00",
         "lastDetailAt": "2026-12-15T15:10:49.494804+00:00",
         "method": "search"
       },
@@ -361591,8 +361620,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363769+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363769+00:00",
+        "checkedAt": "2026-12-17T07:10:21.700410+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.700410+00:00",
         "lastDetailAt": "2026-12-16T20:40:45.857667+00:00",
         "method": "search"
       },
@@ -362030,8 +362059,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363582+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363582+00:00",
+        "checkedAt": "2026-12-17T07:10:21.700355+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.700355+00:00",
         "lastDetailAt": "2026-12-16T21:00:55.797138+00:00",
         "method": "search"
       },
@@ -393948,8 +393977,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361477+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361477+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698444+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698444+00:00",
         "lastDetailAt": "2026-12-17T06:10:43.314938+00:00",
         "method": "search"
       },
@@ -397654,8 +397683,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362476+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362476+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699242+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699242+00:00",
         "lastDetailAt": "2026-12-16T13:10:50.433676+00:00",
         "method": "search"
       },
@@ -405854,8 +405883,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362613+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362613+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699340+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699340+00:00",
         "lastDetailAt": "2026-11-27T07:01:02.569658+00:00",
         "method": "search"
       },
@@ -415885,8 +415914,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362763+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362763+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699513+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699513+00:00",
         "lastDetailAt": "2026-12-13T20:10:51.627179+00:00",
         "method": "search"
       },
@@ -518986,8 +519015,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361984+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361984+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698711+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698711+00:00",
         "lastDetailAt": "2026-12-15T07:22:09.437455+00:00",
         "method": "search"
       },
@@ -519113,8 +519142,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.361417+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.361417+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699023+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699023+00:00",
         "lastDetailAt": "2026-12-17T04:10:49.518323+00:00",
         "method": "search"
       },
@@ -524756,8 +524785,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.363171+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363171+00:00",
+        "checkedAt": "2026-12-17T07:10:21.699924+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.699924+00:00",
         "lastDetailAt": "2026-12-16T13:20:54.401990+00:00",
         "method": "search"
       },
@@ -528032,8 +528061,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-17T07:00:27.362104+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.362104+00:00",
+        "checkedAt": "2026-12-17T07:10:21.698957+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.698957+00:00",
         "lastDetailAt": "2026-12-16T11:10:56.468915+00:00",
         "method": "search"
       },
@@ -855553,7 +855582,7 @@
         "status": "page_missing",
         "reason": "原物件頁回應404，連結待確認",
         "checkedAt": "2026-11-10T11:10:54.931424+00:00",
-        "lastListedAt": "2026-12-17T07:00:27.363464+00:00",
+        "lastListedAt": "2026-12-17T07:10:21.700264+00:00",
         "lastDetailAt": "2026-11-10T11:10:54.931424+00:00",
         "method": "detail"
       },
@@ -881472,7 +881501,7 @@
   "collector": {
     "state": "ready",
     "message": "雲端依序更新：591 每 10 分鐘，Facebook 每 2 小時。",
-    "lastAttemptAt": "2026-12-17T07:00:10.551866+00:00",
-    "lastSuccessAt": "2026-12-17T07:00:57.077303+00:00"
+    "lastAttemptAt": "2026-12-17T07:10:05.633658+00:00",
+    "lastSuccessAt": "2026-12-17T07:10:49.099937+00:00"
   }
 }
