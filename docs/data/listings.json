@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-25T01:11:55.410360+00:00",
+  "generatedAt": "2026-12-25T01:36:50.474447+00:00",
   "historyTrackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
-  "lastCollectedAt": "2026-12-25T01:10:53.758162+00:00",
-  "totalCollected": 12602,
+  "lastCollectedAt": "2026-12-25T01:35:34.343444+00:00",
+  "totalCollected": 12631,
   "sources": [
     {
       "id": "359576301158357",
@@ -52,6 +52,2456 @@
     }
   ],
   "listings": [
+    {
+      "id": "f242bc4579f8cf93",
+      "contentFingerprint": "44d933f0b5dd589732eeb73568c84b973f0fa5fdf16d407f3a4e28a0e687c26a",
+      "url": "https://www.facebook.com/groups/359576301158357/posts/2807888852993744/",
+      "sourceId": "359576301158357",
+      "sourceName": "Facebook",
+      "title": "未看房請勿付費",
+      "district": "永和區",
+      "street": "永和區得和路",
+      "kind": "雅房",
+      "rent": null,
+      "managementFee": 500,
+      "rentMin": 10000,
+      "rentMax": 11000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "清潔費",
+          "amount": 1500,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "已知費用可計算",
+      "fixedFeeNotes": [],
+      "water": "待確認",
+      "electric": "待確認",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:35:34.312622+00:00",
+      "lastSeen": "2026-12-25T01:35:34.312622+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:35:34.312622+00:00",
+        "lastListedAt": "2026-12-25T01:35:34.312622+00:00",
+        "lastDetailAt": "2026-12-25T01:35:34.312622+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:44d933f0b5dd589732eeb73568c84b973f0fa5fdf16d407f3a4e28a0e687c26a"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13006,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "永和區",
+              "street": "永和區得和路",
+              "kind": "雅房",
+              "rent": null,
+              "managementFee": 500,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "待確認",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "已知費用可計算"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce4b069694541413",
+      "contentFingerprint": "7e23a1e8bc8243e3fb64f005883602e8d2e3bd85f9b273ce242720f5df5abe7e",
+      "url": "https://www.facebook.com/groups/359576301158357/posts/2807897566326206/",
+      "sourceId": "359576301158357",
+      "sourceName": "Facebook",
+      "title": "0351B(1151225)",
+      "district": "中和區",
+      "street": "連城路",
+      "kind": "待確認",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": 17951,
+      "rentMax": 18000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "水費",
+          "amount": 100,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "固定月費",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:35:18.915110+00:00",
+      "lastSeen": "2026-12-25T01:35:18.915110+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:35:18.915110+00:00",
+        "lastListedAt": "2026-12-25T01:35:18.915110+00:00",
+        "lastDetailAt": "2026-12-25T01:35:18.915110+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13007,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "中和區",
+              "street": "連城路",
+              "kind": "待確認",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "固定月費",
+              "electric": "台電",
+              "subsidy": "待確認",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "d7c6a305d590d5af",
+      "contentFingerprint": "73b218b5c3dad8ad7c39c5af44cf9dc379f643dd79caf4b06bb268db3e12967a",
+      "url": "https://www.facebook.com/groups/359576301158357/posts/2806744813108148/",
+      "sourceId": "359576301158357",
+      "sourceName": "Facebook",
+      "title": "租金太重、好房難找",
+      "district": "待確認",
+      "street": "",
+      "kind": "待確認",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": null,
+      "rentMax": null,
+      "priceBasis": "租金待確認",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "待確認",
+      "electric": "待確認",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:35:08.822880+00:00",
+      "lastSeen": "2026-12-25T01:35:08.822880+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:35:08.822880+00:00",
+        "lastListedAt": "2026-12-25T01:35:08.822880+00:00",
+        "lastDetailAt": "2026-12-25T01:35:08.822880+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13008,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "待確認",
+              "street": "",
+              "kind": "待確認",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "待確認",
+              "subsidy": "待確認",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9c87189a45ae986a",
+      "contentFingerprint": "8977dd6523f0b349e3ac1b397e0b15e546689ba68be634ebe9c55a3ff020a732",
+      "url": "https://www.facebook.com/groups/359576301158357/posts/2807907266325236/",
+      "sourceId": "359576301158357",
+      "sourceName": "Facebook",
+      "title": "0292D(1151225)",
+      "district": "永和區",
+      "street": "民治街",
+      "kind": "雅房",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": 9992,
+      "rentMax": 14000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "瓦斯費",
+          "amount": 600,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "待確認",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "否",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "原文明列位於總樓層以下，仍須現場核對屋況",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:35:08.811143+00:00",
+      "lastSeen": "2026-12-25T01:35:08.811143+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:35:08.811143+00:00",
+        "lastListedAt": "2026-12-25T01:35:08.811143+00:00",
+        "lastDetailAt": "2026-12-25T01:35:08.811143+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:8977dd6523f0b349e3ac1b397e0b15e546689ba68be634ebe9c55a3ff020a732"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13009,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "永和區",
+              "street": "民治街",
+              "kind": "雅房",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "台電",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "否",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "46ff121f6ec1a3a0",
+      "contentFingerprint": "50bd396c3bed1be9e3bf4631270d4e4046ca64c56c9f8f2f30ad67982bbb05db",
+      "url": "https://www.facebook.com/groups/359576301158357/posts/2807910136324949/",
+      "sourceId": "359576301158357",
+      "sourceName": "Facebook",
+      "title": "師大文青生活圈 × 捷運超便利 × 靜巷質感共居",
+      "district": "中正區",
+      "street": "羅斯福路三段",
+      "kind": "共生合租",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": null,
+      "rentMax": null,
+      "priceBasis": "租金待確認",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "待確認",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:34:41.426591+00:00",
+      "lastSeen": "2026-12-25T01:34:41.426591+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:34:41.426591+00:00",
+        "lastListedAt": "2026-12-25T01:34:41.426591+00:00",
+        "lastDetailAt": "2026-12-25T01:34:41.426591+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:50bd396c3bed1be9e3bf4631270d4e4046ca64c56c9f8f2f30ad67982bbb05db"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13010,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "中正區",
+              "street": "羅斯福路三段",
+              "kind": "共生合租",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "台電",
+              "subsidy": "待確認",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "821ca11c0260496e",
+      "contentFingerprint": "7e23a1e8bc8243e3fb64f005883602e8d2e3bd85f9b273ce242720f5df5abe7e",
+      "url": "https://www.facebook.com/groups/313385739282042/posts/2205620433391887/",
+      "sourceId": "313385739282042",
+      "sourceName": "Facebook",
+      "title": "0351B(1151225)",
+      "district": "中和區",
+      "street": "連城路",
+      "kind": "待確認",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": 17951,
+      "rentMax": 18000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "水費",
+          "amount": 100,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "固定月費",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:30:08.370267+00:00",
+      "lastSeen": "2026-12-25T01:30:08.370267+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:30:08.370267+00:00",
+        "lastListedAt": "2026-12-25T01:30:08.370267+00:00",
+        "lastDetailAt": "2026-12-25T01:30:08.370267+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13011,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "中和區",
+              "street": "連城路",
+              "kind": "待確認",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "固定月費",
+              "electric": "台電",
+              "subsidy": "待確認",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ca9b7189bc134d95",
+      "contentFingerprint": "8782a8f6b114e114059d5b845e2ec2759f3d9c98e1c91d1f3582d800afd25708",
+      "url": "https://www.facebook.com/groups/313385739282042/posts/2205623100058287/",
+      "sourceId": "313385739282042",
+      "sourceName": "Facebook",
+      "title": "北車/全新首租/可貓/(家電家具會補)多間可選",
+      "district": "中正區",
+      "street": "博愛路",
+      "kind": "分租套房",
+      "rent": 16500,
+      "managementFee": null,
+      "rentMin": 16500,
+      "rentMax": 16500,
+      "priceBasis": "原文租金",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": 16500,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "待確認",
+      "electric": "待確認",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "否",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "原文明列位於總樓層以下，仍須現場核對屋況",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:30:08.346257+00:00",
+      "lastSeen": "2026-12-25T01:30:08.346257+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": false,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:30:08.346257+00:00",
+        "lastListedAt": "2026-12-25T01:30:08.346257+00:00",
+        "lastDetailAt": "2026-12-25T01:30:08.346257+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:8782a8f6b114e114059d5b845e2ec2759f3d9c98e1c91d1f3582d800afd25708"
+        },
+        {
+          "type": "same_ad_except_price",
+          "key": "ad:5bbe1b6f89b833b1fd8f5e3e77ecbbc924f10ce32cb80de77030ee205389349b"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13012,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "中正區",
+              "street": "博愛路",
+              "kind": "分租套房",
+              "rent": 16500,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "待確認",
+              "subsidy": "待確認",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": false,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "否",
+              "knownMonthlyCost": 16500,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "3f9b666115f32804",
+      "contentFingerprint": "a353b11b2c429d2545a8fb6ab9feffc9d0c2374540e95aac302e4623dfb1da48",
+      "url": "https://www.facebook.com/groups/313385739282042/posts/2205623663391564/",
+      "sourceId": "313385739282042",
+      "sourceName": "Facebook",
+      "title": "北車、西門站/全新首租/1房1廳/流理台/可貓/(家電家具會補)多間可選",
+      "district": "中正區",
+      "street": "博愛路",
+      "kind": "待確認",
+      "rent": 19500,
+      "managementFee": null,
+      "rentMin": 19500,
+      "rentMax": 19500,
+      "priceBasis": "原文租金",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": 19500,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "待確認",
+      "electric": "待確認",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "否",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "原文明列位於總樓層以下，仍須現場核對屋況",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:30:08.319988+00:00",
+      "lastSeen": "2026-12-25T01:30:08.319988+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": false,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:30:08.319988+00:00",
+        "lastListedAt": "2026-12-25T01:30:08.319988+00:00",
+        "lastDetailAt": "2026-12-25T01:30:08.319988+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13013,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "中正區",
+              "street": "博愛路",
+              "kind": "待確認",
+              "rent": 19500,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "待確認",
+              "subsidy": "待確認",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": false,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "否",
+              "knownMonthlyCost": 19500,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "8c62426f2311d2d5",
+      "contentFingerprint": "938b8841120db2c533c21ad212528e8c38197f1e60da2249c2ee6f116afb511b",
+      "url": "https://www.facebook.com/groups/313385739282042/posts/2205630330057564/",
+      "sourceId": "313385739282042",
+      "sourceName": "Facebook",
+      "title": "板橋區金華街(0372-B)|可租補兩房|全新裝潢|獨立陽台|捷運板橋站|致理科大",
+      "district": "板橋區",
+      "street": "金華街",
+      "kind": "整層住家",
+      "rent": null,
+      "managementFee": 0,
+      "rentMin": 1000,
+      "rentMax": 21900,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "已知費用可計算",
+      "fixedFeeNotes": [],
+      "water": "待確認",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "否",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "原文明列位於總樓層以下，仍須現場核對屋況",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:29:54.438280+00:00",
+      "lastSeen": "2026-12-25T01:29:54.438280+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:29:54.438280+00:00",
+        "lastListedAt": "2026-12-25T01:29:54.438280+00:00",
+        "lastDetailAt": "2026-12-25T01:29:54.438280+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:938b8841120db2c533c21ad212528e8c38197f1e60da2249c2ee6f116afb511b"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13014,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "板橋區",
+              "street": "金華街",
+              "kind": "整層住家",
+              "rent": null,
+              "managementFee": 0,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "台電",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "否",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "已知費用可計算"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "0bb388d5cb8e1b71",
+      "contentFingerprint": "8c6b44bf474f81ab367e1d446a6cc55809bcdc913f58cec755f2f67b8cbfcd8c",
+      "url": "https://www.facebook.com/groups/313385739282042/posts/2205626240057973/",
+      "sourceId": "313385739282042",
+      "sourceName": "Facebook",
+      "title": "台大、公館站走路 5 分鐘|採光佳|雅房 $13500起",
+      "district": "待確認",
+      "street": "",
+      "kind": "雅房",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": 13500,
+      "rentMax": 15000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "台水",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:29:38.746649+00:00",
+      "lastSeen": "2026-12-25T01:29:38.746649+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:29:38.746649+00:00",
+        "lastListedAt": "2026-12-25T01:29:38.746649+00:00",
+        "lastDetailAt": "2026-12-25T01:29:38.746649+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13015,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "待確認",
+              "street": "",
+              "kind": "雅房",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "台水",
+              "electric": "台電",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "04ef77f59a843bf6",
+      "contentFingerprint": "9a269fa71e877f68fc52ec18d53d0e7d0aa016a48ff6307bac9994edd95dcdb9",
+      "url": "https://www.facebook.com/groups/313385739282042/posts/2205627276724536/",
+      "sourceId": "313385739282042",
+      "sourceName": "Facebook",
+      "title": "永和頂溪兩分鐘 徵室友",
+      "district": "永和區",
+      "street": "復興街",
+      "kind": "雅房",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": null,
+      "rentMax": null,
+      "priceBasis": "租金待確認",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "台水",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:29:38.719132+00:00",
+      "lastSeen": "2026-12-25T01:29:38.719132+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:29:38.719132+00:00",
+        "lastListedAt": "2026-12-25T01:29:38.719132+00:00",
+        "lastDetailAt": "2026-12-25T01:29:38.719132+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:9a269fa71e877f68fc52ec18d53d0e7d0aa016a48ff6307bac9994edd95dcdb9"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13016,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "永和區",
+              "street": "復興街",
+              "kind": "雅房",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "台水",
+              "electric": "台電",
+              "subsidy": "待確認",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "66bfe4d081ecce51",
+      "contentFingerprint": "8977dd6523f0b349e3ac1b397e0b15e546689ba68be634ebe9c55a3ff020a732",
+      "url": "https://www.facebook.com/groups/313385739282042/posts/2205628786724385/",
+      "sourceId": "313385739282042",
+      "sourceName": "Facebook",
+      "title": "0292D(1151225)",
+      "district": "永和區",
+      "street": "民治街",
+      "kind": "雅房",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": 9992,
+      "rentMax": 14000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "瓦斯費",
+          "amount": 600,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "待確認",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "否",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "原文明列位於總樓層以下，仍須現場核對屋況",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:29:38.683648+00:00",
+      "lastSeen": "2026-12-25T01:29:38.683648+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:29:38.683648+00:00",
+        "lastListedAt": "2026-12-25T01:29:38.683648+00:00",
+        "lastDetailAt": "2026-12-25T01:29:38.683648+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:8977dd6523f0b349e3ac1b397e0b15e546689ba68be634ebe9c55a3ff020a732"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13017,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "永和區",
+              "street": "民治街",
+              "kind": "雅房",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "台電",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "否",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "0b961fcf50092c90",
+      "contentFingerprint": "be14244c57bbe46283ea9575df290894c96d4746031435d4218f6196cdbc32d3",
+      "url": "https://www.facebook.com/groups/313385739282042/posts/2205636630056934/",
+      "sourceId": "313385739282042",
+      "sourceName": "Facebook",
+      "title": "陽光落地窗大陽台+大公園+專屬乾濕分離衛浴+舒適套房",
+      "district": "中山區",
+      "street": "中山北路一段",
+      "kind": "共生合租",
+      "rent": 19800,
+      "managementFee": null,
+      "rentMin": 19800,
+      "rentMax": 19800,
+      "priceBasis": "原文租金",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": 19800,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "待確認",
+      "electric": "待確認",
+      "electricRate": null,
+      "washingMachine": "獨立專用",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "原文明列獨立或專用洗衣機",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "原文明列中山站，距離待確認",
+      "mentionedStations": [
+        "中山"
+      ],
+      "firstSeen": "2026-12-25T01:29:04.815070+00:00",
+      "lastSeen": "2026-12-25T01:29:04.815070+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": false,
+      "publishedAt": null,
+      "images": [
+        "photos/0b961fcf5009-93486712d60f19.jpg",
+        "photos/0b961fcf5009-8dbac15ad29716.jpg",
+        "photos/0b961fcf5009-6519aa00f79f4e.jpg",
+        "photos/0b961fcf5009-02dbb5c6c27b98.jpg",
+        "photos/0b961fcf5009-c547608175ef57.jpg"
+      ],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:29:04.815070+00:00",
+        "lastListedAt": "2026-12-25T01:29:04.815070+00:00",
+        "lastDetailAt": "2026-12-25T01:29:04.815070+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:be14244c57bbe46283ea9575df290894c96d4746031435d4218f6196cdbc32d3"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13018,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "中山區",
+              "street": "中山北路一段",
+              "kind": "共生合租",
+              "rent": 19800,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "待確認",
+              "subsidy": "待確認",
+              "stationText": "原文明列中山站，距離待確認",
+              "unavailable": false,
+              "ambiguousPrice": false,
+              "availabilityStatus": "listed",
+              "washingMachine": "獨立專用",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": 19800,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "dcba1d3fabde2b30",
+      "contentFingerprint": "7e23a1e8bc8243e3fb64f005883602e8d2e3bd85f9b273ce242720f5df5abe7e",
+      "url": "https://www.facebook.com/groups/180047493384372/posts/1902793577776413/",
+      "sourceId": "180047493384372",
+      "sourceName": "Facebook",
+      "title": "0351B(1151225)",
+      "district": "中和區",
+      "street": "連城路",
+      "kind": "待確認",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": 17951,
+      "rentMax": 18000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "水費",
+          "amount": 100,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "固定月費",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:27:11.549688+00:00",
+      "lastSeen": "2026-12-25T01:27:11.549688+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:27:11.549688+00:00",
+        "lastListedAt": "2026-12-25T01:27:11.549688+00:00",
+        "lastDetailAt": "2026-12-25T01:27:11.549688+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13019,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "中和區",
+              "street": "連城路",
+              "kind": "待確認",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "固定月費",
+              "electric": "台電",
+              "subsidy": "待確認",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "1cef00ff91c88e4d",
+      "contentFingerprint": "44d933f0b5dd589732eeb73568c84b973f0fa5fdf16d407f3a4e28a0e687c26a",
+      "url": "https://www.facebook.com/groups/1513936138926333/posts/4875709812748932/",
+      "sourceId": "1513936138926333",
+      "sourceName": "Facebook",
+      "title": "未看房請勿付費",
+      "district": "永和區",
+      "street": "永和區得和路",
+      "kind": "雅房",
+      "rent": null,
+      "managementFee": 500,
+      "rentMin": 10000,
+      "rentMax": 11000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "清潔費",
+          "amount": 1500,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "已知費用可計算",
+      "fixedFeeNotes": [],
+      "water": "待確認",
+      "electric": "待確認",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:25:44.067228+00:00",
+      "lastSeen": "2026-12-25T01:25:44.067228+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:25:44.067228+00:00",
+        "lastListedAt": "2026-12-25T01:25:44.067228+00:00",
+        "lastDetailAt": "2026-12-25T01:25:44.067228+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:44d933f0b5dd589732eeb73568c84b973f0fa5fdf16d407f3a4e28a0e687c26a"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13020,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "永和區",
+              "street": "永和區得和路",
+              "kind": "雅房",
+              "rent": null,
+              "managementFee": 500,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "待確認",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "已知費用可計算"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "260da81fbc1a3b1f",
+      "contentFingerprint": "7e23a1e8bc8243e3fb64f005883602e8d2e3bd85f9b273ce242720f5df5abe7e",
+      "url": "https://www.facebook.com/groups/1513936138926333/posts/4875719332747980/",
+      "sourceId": "1513936138926333",
+      "sourceName": "Facebook",
+      "title": "0351B(1151225)",
+      "district": "中和區",
+      "street": "連城路",
+      "kind": "待確認",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": 17951,
+      "rentMax": 18000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "水費",
+          "amount": 100,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "固定月費",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:25:44.029293+00:00",
+      "lastSeen": "2026-12-25T01:25:44.029293+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:25:44.029293+00:00",
+        "lastListedAt": "2026-12-25T01:25:44.029293+00:00",
+        "lastDetailAt": "2026-12-25T01:25:44.029293+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13021,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "中和區",
+              "street": "連城路",
+              "kind": "待確認",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "固定月費",
+              "electric": "台電",
+              "subsidy": "待確認",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "3a293ec13211b033",
+      "contentFingerprint": "8977dd6523f0b349e3ac1b397e0b15e546689ba68be634ebe9c55a3ff020a732",
+      "url": "https://www.facebook.com/groups/1513936138926333/posts/4875730289413551/",
+      "sourceId": "1513936138926333",
+      "sourceName": "Facebook",
+      "title": "0292D(1151225)",
+      "district": "永和區",
+      "street": "民治街",
+      "kind": "雅房",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": 9992,
+      "rentMax": 14000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "瓦斯費",
+          "amount": 600,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "待確認",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "否",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "原文明列位於總樓層以下，仍須現場核對屋況",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:25:16.934537+00:00",
+      "lastSeen": "2026-12-25T01:25:16.934537+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:25:16.934537+00:00",
+        "lastListedAt": "2026-12-25T01:25:16.934537+00:00",
+        "lastDetailAt": "2026-12-25T01:25:16.934537+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:8977dd6523f0b349e3ac1b397e0b15e546689ba68be634ebe9c55a3ff020a732"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13022,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "永和區",
+              "street": "民治街",
+              "kind": "雅房",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "台電",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "否",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ecb8f9ac2d71e5ba",
+      "contentFingerprint": "9bd730c0fda1dd63f27df1ca81ba077bbf86dfdd0d5f8aa29904a9b590bed4df",
+      "url": "https://www.facebook.com/groups/464870710346711/posts/3637958333037917/",
+      "sourceId": "464870710346711",
+      "sourceName": "Facebook",
+      "title": "171E雙連站3分鐘|電梯雅房|可租補|垃圾代收|完整生活圈】",
+      "district": "待確認",
+      "street": "",
+      "kind": "共生合租",
+      "rent": 14800,
+      "managementFee": 800,
+      "rentMin": 14800,
+      "rentMax": 14800,
+      "priceBasis": "原文租金",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": 15600,
+      "fixedFeesStatus": "已知費用可計算",
+      "fixedFeeNotes": [],
+      "water": "待確認",
+      "electric": "待確認",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "原文明列雙連站，距離待確認",
+      "mentionedStations": [
+        "雙連"
+      ],
+      "firstSeen": "2026-12-25T01:24:11.399115+00:00",
+      "lastSeen": "2026-12-25T01:24:11.399115+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": false,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:24:11.399115+00:00",
+        "lastListedAt": "2026-12-25T01:24:11.399115+00:00",
+        "lastDetailAt": "2026-12-25T01:24:11.399115+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13023,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "待確認",
+              "street": "",
+              "kind": "共生合租",
+              "rent": 14800,
+              "managementFee": 800,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "待確認",
+              "subsidy": "可租補",
+              "stationText": "原文明列雙連站，距離待確認",
+              "unavailable": false,
+              "ambiguousPrice": false,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": 15600,
+              "fixedFeesStatus": "已知費用可計算"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "6083b23a59bb2b3c",
+      "contentFingerprint": "44d933f0b5dd589732eeb73568c84b973f0fa5fdf16d407f3a4e28a0e687c26a",
+      "url": "https://www.facebook.com/groups/464870710346711/posts/3637986586368425/",
+      "sourceId": "464870710346711",
+      "sourceName": "Facebook",
+      "title": "未看房請勿付費",
+      "district": "永和區",
+      "street": "永和區得和路",
+      "kind": "雅房",
+      "rent": null,
+      "managementFee": 500,
+      "rentMin": 10000,
+      "rentMax": 11000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "清潔費",
+          "amount": 1500,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "已知費用可計算",
+      "fixedFeeNotes": [],
+      "water": "待確認",
+      "electric": "待確認",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:23:58.940337+00:00",
+      "lastSeen": "2026-12-25T01:23:58.940337+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:23:58.940337+00:00",
+        "lastListedAt": "2026-12-25T01:23:58.940337+00:00",
+        "lastDetailAt": "2026-12-25T01:23:58.940337+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:44d933f0b5dd589732eeb73568c84b973f0fa5fdf16d407f3a4e28a0e687c26a"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13024,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "永和區",
+              "street": "永和區得和路",
+              "kind": "雅房",
+              "rent": null,
+              "managementFee": 500,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "待確認",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "已知費用可計算"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "37bc47b259e96f9b",
+      "contentFingerprint": "7e23a1e8bc8243e3fb64f005883602e8d2e3bd85f9b273ce242720f5df5abe7e",
+      "url": "https://www.facebook.com/groups/464870710346711/posts/3637996906367393/",
+      "sourceId": "464870710346711",
+      "sourceName": "Facebook",
+      "title": "0351B(1151225)",
+      "district": "中和區",
+      "street": "連城路",
+      "kind": "待確認",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": 17951,
+      "rentMax": 18000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "水費",
+          "amount": 100,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "固定月費",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:23:58.914524+00:00",
+      "lastSeen": "2026-12-25T01:23:58.914524+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:23:58.914524+00:00",
+        "lastListedAt": "2026-12-25T01:23:58.914524+00:00",
+        "lastDetailAt": "2026-12-25T01:23:58.914524+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13025,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "中和區",
+              "street": "連城路",
+              "kind": "待確認",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "固定月費",
+              "electric": "台電",
+              "subsidy": "待確認",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "f610dc8f2c6b8d92",
+      "contentFingerprint": "8977dd6523f0b349e3ac1b397e0b15e546689ba68be634ebe9c55a3ff020a732",
+      "url": "https://www.facebook.com/groups/464870710346711/posts/3638008803032870/",
+      "sourceId": "464870710346711",
+      "sourceName": "Facebook",
+      "title": "0292D(1151225)",
+      "district": "永和區",
+      "street": "民治街",
+      "kind": "雅房",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": 9992,
+      "rentMax": 14000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [
+        {
+          "label": "瓦斯費",
+          "amount": 600,
+          "included": false
+        }
+      ],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "待確認",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "否",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "原文明列位於總樓層以下，仍須現場核對屋況",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:23:58.868585+00:00",
+      "lastSeen": "2026-12-25T01:23:58.868585+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:23:58.868585+00:00",
+        "lastListedAt": "2026-12-25T01:23:58.868585+00:00",
+        "lastDetailAt": "2026-12-25T01:23:58.868585+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:8977dd6523f0b349e3ac1b397e0b15e546689ba68be634ebe9c55a3ff020a732"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13026,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "永和區",
+              "street": "民治街",
+              "kind": "雅房",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "台電",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "否",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ce5ced049cd477af",
+      "contentFingerprint": "24026681479653b346180576d83e67883043016a054b8ad9a5efd80c3b4525bb",
+      "url": "https://www.facebook.com/groups/464870710346711/posts/3638020019698415/",
+      "sourceId": "464870710346711",
+      "sourceName": "Facebook",
+      "title": "【出租文】",
+      "district": "大同區",
+      "street": "長安西路",
+      "kind": "待確認",
+      "rent": 42000,
+      "managementFee": null,
+      "rentMin": 42000,
+      "rentMax": 42000,
+      "priceBasis": "原文租金",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": 42000,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "待確認",
+      "electric": "按度另計",
+      "electricRate": 5.0,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:23:31.924856+00:00",
+      "lastSeen": "2026-12-25T01:23:31.924856+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": false,
+      "publishedAt": null,
+      "images": [
+        "photos/ce5ced049cd4-59dba0553e7c1b.jpg",
+        "photos/ce5ced049cd4-0cae6c745ab79c.jpg",
+        "photos/ce5ced049cd4-e9b92fe250e018.jpg",
+        "photos/ce5ced049cd4-3b42bf9d33a75d.jpg",
+        "photos/ce5ced049cd4-095b35b2c92cb9.jpg"
+      ],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:23:31.924856+00:00",
+        "lastListedAt": "2026-12-25T01:23:31.924856+00:00",
+        "lastDetailAt": "2026-12-25T01:23:31.924856+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13027,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "大同區",
+              "street": "長安西路",
+              "kind": "待確認",
+              "rent": 42000,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "按度另計",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": false,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": 42000,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "35bf9aac7338c00b",
+      "contentFingerprint": "61723754f127f545dcc65e494cbb28dcad2bded1e18511cb262405bdb4dd1848",
+      "url": "https://www.facebook.com/groups/459966811445588/posts/2460297678079148/",
+      "sourceId": "459966811445588",
+      "sourceName": "Facebook",
+      "title": "未看房匯款是詐騙",
+      "district": "大同區",
+      "street": "哈密街",
+      "kind": "雅房",
+      "rent": 14800,
+      "managementFee": null,
+      "rentMin": 14800,
+      "rentMax": 14800,
+      "priceBasis": "原文租金",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": 14800,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "待確認",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:22:37.381020+00:00",
+      "lastSeen": "2026-12-25T01:22:37.381020+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": false,
+      "publishedAt": null,
+      "images": [
+        "photos/35bf9aac7338-36ec41ff9aa925.jpg",
+        "photos/35bf9aac7338-66187bf400260e.jpg",
+        "photos/35bf9aac7338-c49c8b861abc94.jpg",
+        "photos/35bf9aac7338-d842e58d2950a1.jpg",
+        "photos/35bf9aac7338-18f2e9d6e49610.jpg"
+      ],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:22:37.381020+00:00",
+        "lastListedAt": "2026-12-25T01:22:37.381020+00:00",
+        "lastDetailAt": "2026-12-25T01:22:37.381020+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:61723754f127f545dcc65e494cbb28dcad2bded1e18511cb262405bdb4dd1848"
+        },
+        {
+          "type": "same_ad_except_price",
+          "key": "ad:e1f7ea511efe0b748f05dab345f4ebea8c584294711add46fb513d216864fb6b"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13028,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "大同區",
+              "street": "哈密街",
+              "kind": "雅房",
+              "rent": 14800,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "待確認",
+              "electric": "台電",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": false,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": 14800,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "32e27a6bb528da60",
+      "contentFingerprint": "8c6b44bf474f81ab367e1d446a6cc55809bcdc913f58cec755f2f67b8cbfcd8c",
+      "url": "https://www.facebook.com/groups/459966811445588/posts/2460310191411230/",
+      "sourceId": "459966811445588",
+      "sourceName": "Facebook",
+      "title": "台大、公館站走路 5 分鐘|採光佳|雅房 $13500起",
+      "district": "待確認",
+      "street": "",
+      "kind": "雅房",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": 13500,
+      "rentMax": 15000,
+      "priceBasis": "原文多個租金，未選定房型",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "台水",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "可租補",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:22:26.431918+00:00",
+      "lastSeen": "2026-12-25T01:22:26.431918+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:22:26.431918+00:00",
+        "lastListedAt": "2026-12-25T01:22:26.431918+00:00",
+        "lastDetailAt": "2026-12-25T01:22:26.431918+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13029,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "待確認",
+              "street": "",
+              "kind": "雅房",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "台水",
+              "electric": "台電",
+              "subsidy": "可租補",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "c9c9a83219a28aa4",
+      "contentFingerprint": "9a269fa71e877f68fc52ec18d53d0e7d0aa016a48ff6307bac9994edd95dcdb9",
+      "url": "https://www.facebook.com/groups/459966811445588/posts/2460314431410806/",
+      "sourceId": "459966811445588",
+      "sourceName": "Facebook",
+      "title": "永和頂溪兩分鐘 徵室友",
+      "district": "永和區",
+      "street": "復興街",
+      "kind": "雅房",
+      "rent": null,
+      "managementFee": null,
+      "rentMin": null,
+      "rentMax": null,
+      "priceBasis": "租金待確認",
+      "extraFee": "",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": null,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "管理費未明列"
+      ],
+      "water": "台水",
+      "electric": "台電",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "待確認",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "沒有足夠樓層／非頂加資訊；頂樓本身不等於頂加",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "",
+      "mentionedStations": [],
+      "firstSeen": "2026-12-25T01:21:49.828783+00:00",
+      "lastSeen": "2026-12-25T01:21:49.828783+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": true,
+      "publishedAt": null,
+      "images": [],
+      "location": null,
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:21:49.828783+00:00",
+        "lastListedAt": "2026-12-25T01:21:49.828783+00:00",
+        "lastDetailAt": "2026-12-25T01:21:49.828783+00:00",
+        "method": "post"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_text",
+          "key": "text:9a269fa71e877f68fc52ec18d53d0e7d0aa016a48ff6307bac9994edd95dcdb9"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13030,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "永和區",
+              "street": "復興街",
+              "kind": "雅房",
+              "rent": null,
+              "managementFee": null,
+              "extraFee": "",
+              "water": "台水",
+              "electric": "台電",
+              "subsidy": "待確認",
+              "stationText": "",
+              "unavailable": false,
+              "ambiguousPrice": true,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "待確認",
+              "knownMonthlyCost": null,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "ec6abc89fa9aa115",
+      "contentFingerprint": "bb3fd81ce434623284f7f946ebe5169cce9899575f363f7b8c798bfdd5b2b4d0",
+      "url": "https://rent.591.com.tw/22572316",
+      "sourceId": "591",
+      "sourceName": "591",
+      "title": "雙連捷運、新裝潢採光、女性專屬/垃圾代收/管理員 優選好屋",
+      "district": "中山區",
+      "street": "民生西路",
+      "kind": "獨立套房",
+      "rent": 13999,
+      "managementFee": 500,
+      "rentMin": 13999,
+      "rentMax": 13999,
+      "priceBasis": "原文租金",
+      "extraFee": "來源列 500 元／月，與管理費同額，請確認是否同一筆，勿自行重複加計",
+      "fixedMonthlyFees": [],
+      "knownMonthlyCost": 14499,
+      "fixedFeesStatus": "待確認",
+      "fixedFeeNotes": [
+        "來源另列未拆項的額外月費，可能與已列費用重複，須確認"
+      ],
+      "water": "待確認",
+      "electric": "待確認",
+      "electricRate": null,
+      "washingMachine": "待確認",
+      "rooftopAddition": "否",
+      "requirementEvidence": {
+        "washingMachine": "只寫洗衣機或未寫使用方式，不能視為獨立專用",
+        "rooftopAddition": "原文明列位於總樓層以下，仍須現場核對屋況",
+        "utilities": []
+      },
+      "subsidy": "待確認",
+      "stationPriority": false,
+      "stationText": "原文明列距雙連 171 公尺",
+      "mentionedStations": [
+        "雙連"
+      ],
+      "firstSeen": "2026-12-25T01:20:45.080899+00:00",
+      "lastSeen": "2026-12-25T01:20:45.080899+00:00",
+      "unavailable": false,
+      "nonListing": false,
+      "ambiguousPrice": false,
+      "publishedAt": null,
+      "images": [
+        "photos/ec6abc89fa9a-cba0e75feed1cc.jpg",
+        "photos/ec6abc89fa9a-94bc1f5eb00722.jpg",
+        "photos/ec6abc89fa9a-0597a8bc86ff9d.jpg",
+        "photos/ec6abc89fa9a-e300237d6cf774.jpg",
+        "photos/ec6abc89fa9a-9226ca42c0d6b5.jpg",
+        "photos/ec6abc89fa9a-774fc7e2a74f35.jpg"
+      ],
+      "location": {
+        "lat": 25.0579125,
+        "lng": 121.5223503,
+        "label": "來源提供的位置，非門牌保證"
+      },
+      "linkedListings": [],
+      "availability": {
+        "status": "listed",
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:20:45.080899+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629658+00:00",
+        "lastDetailAt": "2026-12-25T01:20:45.080899+00:00",
+        "method": "detail"
+      },
+      "identityEvidence": [
+        {
+          "type": "same_591_listing",
+          "key": "591:22572316"
+        },
+        {
+          "type": "same_text",
+          "key": "text:bb3fd81ce434623284f7f946ebe5169cce9899575f363f7b8c798bfdd5b2b4d0"
+        },
+        {
+          "type": "same_ad_except_price",
+          "key": "ad:5f6894110735615cdf05f851ad9ca89576778abc2ba0c96e765f1b0ad98b9748"
+        }
+      ],
+      "history": {
+        "trackingStartedAt": "2026-11-05T00:05:47.772651+00:00",
+        "firstObservedAt": "2026-12-25T01:36:47.972699+00:00",
+        "totalEvents": 1,
+        "events": [
+          {
+            "id": 13031,
+            "time": "2026-12-25T01:36:47.972699+00:00",
+            "type": "new",
+            "changes": [],
+            "initial": {
+              "district": "中山區",
+              "street": "民生西路",
+              "kind": "獨立套房",
+              "rent": 13999,
+              "managementFee": 500,
+              "extraFee": "來源列 500 元／月，與管理費同額，請確認是否同一筆，勿自行重複加計",
+              "water": "待確認",
+              "electric": "待確認",
+              "subsidy": "待確認",
+              "stationText": "原文明列距雙連 171 公尺",
+              "unavailable": false,
+              "ambiguousPrice": false,
+              "availabilityStatus": "listed",
+              "washingMachine": "待確認",
+              "rooftopAddition": "否",
+              "knownMonthlyCost": 14499,
+              "fixedFeesStatus": "待確認"
+            }
+          }
+        ]
+      }
+    },
     {
       "id": "7dbb1d1fd0c0b9a4",
       "contentFingerprint": "c15d6295c396d9ea8420f1a4c61792b8e768cea374064caaeb9207ff6f79c06b",
@@ -268,7 +2718,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T23:27:41.398407+00:00",
-      "lastSeen": "2026-12-24T23:27:41.398407+00:00",
+      "lastSeen": "2026-12-25T01:27:37.821259+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": true,
@@ -279,9 +2729,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:27:41.398407+00:00",
-        "lastListedAt": "2026-12-24T23:27:41.398407+00:00",
-        "lastDetailAt": "2026-12-24T23:27:41.398407+00:00",
+        "checkedAt": "2026-12-25T01:27:37.821259+00:00",
+        "lastListedAt": "2026-12-25T01:27:37.821259+00:00",
+        "lastDetailAt": "2026-12-25T01:27:37.821259+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -358,7 +2808,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T23:27:19.240344+00:00",
-      "lastSeen": "2026-12-24T23:27:19.240344+00:00",
+      "lastSeen": "2026-12-25T01:27:37.624153+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -369,9 +2819,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:27:19.240344+00:00",
-        "lastListedAt": "2026-12-24T23:27:19.240344+00:00",
-        "lastDetailAt": "2026-12-24T23:27:19.240344+00:00",
+        "checkedAt": "2026-12-25T01:27:37.624153+00:00",
+        "lastListedAt": "2026-12-25T01:27:37.624153+00:00",
+        "lastDetailAt": "2026-12-25T01:27:37.624153+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -445,7 +2895,7 @@
         "行天宮"
       ],
       "firstSeen": "2026-12-24T23:23:46.700490+00:00",
-      "lastSeen": "2026-12-24T23:23:46.700490+00:00",
+      "lastSeen": "2026-12-25T01:24:25.101488+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": true,
@@ -462,9 +2912,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:23:46.700490+00:00",
-        "lastListedAt": "2026-12-24T23:23:46.700490+00:00",
-        "lastDetailAt": "2026-12-24T23:23:46.700490+00:00",
+        "checkedAt": "2026-12-25T01:24:25.101488+00:00",
+        "lastListedAt": "2026-12-25T01:24:25.101488+00:00",
+        "lastDetailAt": "2026-12-25T01:24:25.101488+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -635,7 +3085,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T21:32:45.398216+00:00",
-      "lastSeen": "2026-12-24T23:32:30.110588+00:00",
+      "lastSeen": "2026-12-25T01:32:48.402001+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -646,9 +3096,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:32:30.110588+00:00",
-        "lastListedAt": "2026-12-24T23:32:30.110588+00:00",
-        "lastDetailAt": "2026-12-24T23:32:30.110588+00:00",
+        "checkedAt": "2026-12-25T01:32:48.402001+00:00",
+        "lastListedAt": "2026-12-25T01:32:48.402001+00:00",
+        "lastDetailAt": "2026-12-25T01:32:48.402001+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -1276,7 +3726,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T21:28:14.203926+00:00",
-      "lastSeen": "2026-12-24T23:27:58.647261+00:00",
+      "lastSeen": "2026-12-25T01:27:57.062856+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -1287,9 +3737,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:27:58.647261+00:00",
-        "lastListedAt": "2026-12-24T23:27:58.647261+00:00",
-        "lastDetailAt": "2026-12-24T23:27:58.647261+00:00",
+        "checkedAt": "2026-12-25T01:27:57.062856+00:00",
+        "lastListedAt": "2026-12-25T01:27:57.062856+00:00",
+        "lastDetailAt": "2026-12-25T01:27:57.062856+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -1363,7 +3813,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T21:27:23.403024+00:00",
-      "lastSeen": "2026-12-24T23:27:58.617320+00:00",
+      "lastSeen": "2026-12-25T01:27:57.034442+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -1374,9 +3824,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:27:58.617320+00:00",
-        "lastListedAt": "2026-12-24T23:27:58.617320+00:00",
-        "lastDetailAt": "2026-12-24T23:27:58.617320+00:00",
+        "checkedAt": "2026-12-25T01:27:57.034442+00:00",
+        "lastListedAt": "2026-12-25T01:27:57.034442+00:00",
+        "lastDetailAt": "2026-12-25T01:27:57.034442+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -1910,8 +4360,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.109001+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.109001+00:00",
+        "checkedAt": "2026-12-25T01:20:29.630059+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.630059+00:00",
         "lastDetailAt": "2026-12-24T20:10:54.165756+00:00",
         "method": "search"
       },
@@ -2169,7 +4619,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T19:24:03.464948+00:00",
-      "lastSeen": "2026-12-24T23:34:16.948223+00:00",
+      "lastSeen": "2026-12-25T01:35:34.343444+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -2180,9 +4630,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:34:16.948223+00:00",
-        "lastListedAt": "2026-12-24T23:34:16.948223+00:00",
-        "lastDetailAt": "2026-12-24T23:34:16.948223+00:00",
+        "checkedAt": "2026-12-25T01:35:34.343444+00:00",
+        "lastListedAt": "2026-12-25T01:35:34.343444+00:00",
+        "lastDetailAt": "2026-12-25T01:35:34.343444+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -2698,7 +5148,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T19:17:50.050060+00:00",
-      "lastSeen": "2026-12-24T23:28:12.820285+00:00",
+      "lastSeen": "2026-12-25T01:28:17.824050+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": true,
@@ -2709,9 +5159,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:28:12.820285+00:00",
-        "lastListedAt": "2026-12-24T23:28:12.820285+00:00",
-        "lastDetailAt": "2026-12-24T23:28:12.820285+00:00",
+        "checkedAt": "2026-12-25T01:28:17.824050+00:00",
+        "lastListedAt": "2026-12-25T01:28:17.824050+00:00",
+        "lastDetailAt": "2026-12-25T01:28:17.824050+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -2788,7 +5238,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T19:17:50.024876+00:00",
-      "lastSeen": "2026-12-24T23:28:12.789181+00:00",
+      "lastSeen": "2026-12-25T01:28:17.796865+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": true,
@@ -2799,9 +5249,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:28:12.789181+00:00",
-        "lastListedAt": "2026-12-24T23:28:12.789181+00:00",
-        "lastDetailAt": "2026-12-24T23:28:12.789181+00:00",
+        "checkedAt": "2026-12-25T01:28:17.796865+00:00",
+        "lastListedAt": "2026-12-25T01:28:17.796865+00:00",
+        "lastDetailAt": "2026-12-25T01:28:17.796865+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -2875,7 +5325,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T19:17:49.994860+00:00",
-      "lastSeen": "2026-12-24T23:28:12.762833+00:00",
+      "lastSeen": "2026-12-25T01:28:17.746273+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": true,
@@ -2886,9 +5336,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:28:12.762833+00:00",
-        "lastListedAt": "2026-12-24T23:28:12.762833+00:00",
-        "lastDetailAt": "2026-12-24T23:28:12.762833+00:00",
+        "checkedAt": "2026-12-25T01:28:17.746273+00:00",
+        "lastListedAt": "2026-12-25T01:28:17.746273+00:00",
+        "lastDetailAt": "2026-12-25T01:28:17.746273+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -2968,7 +5418,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T19:17:20.303366+00:00",
-      "lastSeen": "2026-12-24T23:27:58.704202+00:00",
+      "lastSeen": "2026-12-25T01:27:57.110843+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -2979,9 +5429,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:27:58.704202+00:00",
-        "lastListedAt": "2026-12-24T23:27:58.704202+00:00",
-        "lastDetailAt": "2026-12-24T23:27:58.704202+00:00",
+        "checkedAt": "2026-12-25T01:27:57.110843+00:00",
+        "lastListedAt": "2026-12-25T01:27:57.110843+00:00",
+        "lastDetailAt": "2026-12-25T01:27:57.110843+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -3053,7 +5503,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T19:15:57.162625+00:00",
-      "lastSeen": "2026-12-24T23:25:58.636388+00:00",
+      "lastSeen": "2026-12-25T01:26:04.469047+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": true,
@@ -3064,9 +5514,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:25:58.636388+00:00",
-        "lastListedAt": "2026-12-24T23:25:58.636388+00:00",
-        "lastDetailAt": "2026-12-24T23:25:58.636388+00:00",
+        "checkedAt": "2026-12-25T01:26:04.469047+00:00",
+        "lastListedAt": "2026-12-25T01:26:04.469047+00:00",
+        "lastDetailAt": "2026-12-25T01:26:04.469047+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -3146,7 +5596,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T19:15:57.068063+00:00",
-      "lastSeen": "2026-12-24T23:25:28.147430+00:00",
+      "lastSeen": "2026-12-25T01:26:04.445027+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -3157,9 +5607,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:25:28.147430+00:00",
-        "lastListedAt": "2026-12-24T23:25:28.147430+00:00",
-        "lastDetailAt": "2026-12-24T23:25:28.147430+00:00",
+        "checkedAt": "2026-12-25T01:26:04.445027+00:00",
+        "lastListedAt": "2026-12-25T01:26:04.445027+00:00",
+        "lastDetailAt": "2026-12-25T01:26:04.445027+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -4573,7 +7023,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T17:13:27.527903+00:00",
-      "lastSeen": "2026-12-24T23:33:10.803412+00:00",
+      "lastSeen": "2026-12-25T01:33:31.845488+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -4584,9 +7034,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:33:10.803412+00:00",
-        "lastListedAt": "2026-12-24T23:33:10.803412+00:00",
-        "lastDetailAt": "2026-12-24T23:33:10.803412+00:00",
+        "checkedAt": "2026-12-25T01:33:31.845488+00:00",
+        "lastListedAt": "2026-12-25T01:33:31.845488+00:00",
+        "lastDetailAt": "2026-12-25T01:33:31.845488+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -4658,7 +7108,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T17:12:57.096288+00:00",
-      "lastSeen": "2026-12-24T23:32:59.128531+00:00",
+      "lastSeen": "2026-12-25T01:33:19.847036+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": true,
@@ -4669,9 +7119,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:32:59.128531+00:00",
-        "lastListedAt": "2026-12-24T23:32:59.128531+00:00",
-        "lastDetailAt": "2026-12-24T23:32:59.128531+00:00",
+        "checkedAt": "2026-12-25T01:33:19.847036+00:00",
+        "lastListedAt": "2026-12-25T01:33:19.847036+00:00",
+        "lastDetailAt": "2026-12-25T01:33:19.847036+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -5922,7 +8372,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T17:05:59.655423+00:00",
-      "lastSeen": "2026-12-24T23:25:58.722872+00:00",
+      "lastSeen": "2026-12-25T01:26:04.542768+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -5933,9 +8383,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:25:58.722872+00:00",
-        "lastListedAt": "2026-12-24T23:25:58.722872+00:00",
-        "lastDetailAt": "2026-12-24T23:25:58.722872+00:00",
+        "checkedAt": "2026-12-25T01:26:04.542768+00:00",
+        "lastListedAt": "2026-12-25T01:26:04.542768+00:00",
+        "lastDetailAt": "2026-12-25T01:26:04.542768+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -6020,7 +8470,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T17:05:39.532213+00:00",
-      "lastSeen": "2026-12-24T23:25:58.672118+00:00",
+      "lastSeen": "2026-12-25T01:26:04.520167+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -6031,9 +8481,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:25:58.672118+00:00",
-        "lastListedAt": "2026-12-24T23:25:58.672118+00:00",
-        "lastDetailAt": "2026-12-24T23:25:58.672118+00:00",
+        "checkedAt": "2026-12-25T01:26:04.520167+00:00",
+        "lastListedAt": "2026-12-25T01:26:04.520167+00:00",
+        "lastDetailAt": "2026-12-25T01:26:04.520167+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -8950,7 +11400,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T14:55:27.676806+00:00",
-      "lastSeen": "2026-12-24T23:26:13.159674+00:00",
+      "lastSeen": "2026-12-25T01:26:04.594500+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -8961,9 +11411,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:26:13.159674+00:00",
-        "lastListedAt": "2026-12-24T23:26:13.159674+00:00",
-        "lastDetailAt": "2026-12-24T23:26:13.159674+00:00",
+        "checkedAt": "2026-12-25T01:26:04.594500+00:00",
+        "lastListedAt": "2026-12-25T01:26:04.594500+00:00",
+        "lastDetailAt": "2026-12-25T01:26:04.594500+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -11093,7 +13543,7 @@
       "stationText": "原文明列距捷運約 700 公尺",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T13:03:22.445176+00:00",
-      "lastSeen": "2026-12-24T23:33:28.711263+00:00",
+      "lastSeen": "2026-12-25T01:33:50.443948+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": true,
@@ -11104,9 +13554,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:33:28.711263+00:00",
-        "lastListedAt": "2026-12-24T23:33:28.711263+00:00",
-        "lastDetailAt": "2026-12-24T23:33:28.711263+00:00",
+        "checkedAt": "2026-12-25T01:33:50.443948+00:00",
+        "lastListedAt": "2026-12-25T01:33:50.443948+00:00",
+        "lastDetailAt": "2026-12-25T01:33:50.443948+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -11180,7 +13630,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T13:02:32.499686+00:00",
-      "lastSeen": "2026-12-24T17:11:49.394746+00:00",
+      "lastSeen": "2026-12-25T01:32:00.557831+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": true,
@@ -11191,9 +13641,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T17:11:49.394746+00:00",
-        "lastListedAt": "2026-12-24T17:11:49.394746+00:00",
-        "lastDetailAt": "2026-12-24T17:11:49.394746+00:00",
+        "checkedAt": "2026-12-25T01:32:00.557831+00:00",
+        "lastListedAt": "2026-12-25T01:32:00.557831+00:00",
+        "lastDetailAt": "2026-12-25T01:32:00.557831+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -11270,7 +13720,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T13:02:32.447850+00:00",
-      "lastSeen": "2026-12-24T17:11:49.344956+00:00",
+      "lastSeen": "2026-12-25T01:32:00.531990+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -11281,9 +13731,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T17:11:49.344956+00:00",
-        "lastListedAt": "2026-12-24T17:11:49.344956+00:00",
-        "lastDetailAt": "2026-12-24T17:11:49.344956+00:00",
+        "checkedAt": "2026-12-25T01:32:00.531990+00:00",
+        "lastListedAt": "2026-12-25T01:32:00.531990+00:00",
+        "lastDetailAt": "2026-12-25T01:32:00.531990+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -11366,7 +13816,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T13:02:11.839736+00:00",
-      "lastSeen": "2026-12-24T23:31:38.907914+00:00",
+      "lastSeen": "2026-12-25T01:31:40.028289+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": true,
@@ -11377,9 +13827,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:31:38.907914+00:00",
-        "lastListedAt": "2026-12-24T23:31:38.907914+00:00",
-        "lastDetailAt": "2026-12-24T23:31:38.907914+00:00",
+        "checkedAt": "2026-12-25T01:31:40.028289+00:00",
+        "lastListedAt": "2026-12-25T01:31:40.028289+00:00",
+        "lastDetailAt": "2026-12-25T01:31:40.028289+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -11464,7 +13914,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T13:02:11.817266+00:00",
-      "lastSeen": "2026-12-24T23:31:38.855678+00:00",
+      "lastSeen": "2026-12-25T01:31:39.957302+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -11475,9 +13925,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:31:38.855678+00:00",
-        "lastListedAt": "2026-12-24T23:31:38.855678+00:00",
-        "lastDetailAt": "2026-12-24T23:31:38.855678+00:00",
+        "checkedAt": "2026-12-25T01:31:39.957302+00:00",
+        "lastListedAt": "2026-12-25T01:31:39.957302+00:00",
+        "lastDetailAt": "2026-12-25T01:31:39.957302+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -11562,7 +14012,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T13:02:11.772997+00:00",
-      "lastSeen": "2026-12-24T23:31:38.826378+00:00",
+      "lastSeen": "2026-12-25T01:31:39.921976+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -11573,9 +14023,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:31:38.826378+00:00",
-        "lastListedAt": "2026-12-24T23:31:38.826378+00:00",
-        "lastDetailAt": "2026-12-24T23:31:38.826378+00:00",
+        "checkedAt": "2026-12-25T01:31:39.921976+00:00",
+        "lastListedAt": "2026-12-25T01:31:39.921976+00:00",
+        "lastDetailAt": "2026-12-25T01:31:39.921976+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -11654,7 +14104,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T13:02:00.020897+00:00",
-      "lastSeen": "2026-12-24T23:31:25.555914+00:00",
+      "lastSeen": "2026-12-25T01:31:25.415270+00:00",
       "unavailable": true,
       "nonListing": false,
       "ambiguousPrice": true,
@@ -11665,9 +14115,9 @@
       "availability": {
         "status": "closed",
         "reason": "原文明列已出租／下架",
-        "checkedAt": "2026-12-24T23:31:25.555914+00:00",
-        "lastListedAt": "2026-12-24T23:31:25.555914+00:00",
-        "lastDetailAt": "2026-12-24T23:31:25.555914+00:00",
+        "checkedAt": "2026-12-25T01:31:25.415270+00:00",
+        "lastListedAt": "2026-12-25T01:31:25.415270+00:00",
+        "lastDetailAt": "2026-12-25T01:31:25.415270+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -11746,7 +14196,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T13:01:59.734070+00:00",
-      "lastSeen": "2026-12-24T23:31:09.809269+00:00",
+      "lastSeen": "2026-12-25T01:31:25.335214+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -11757,9 +14207,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:31:09.809269+00:00",
-        "lastListedAt": "2026-12-24T23:31:09.809269+00:00",
-        "lastDetailAt": "2026-12-24T23:31:09.809269+00:00",
+        "checkedAt": "2026-12-25T01:31:25.335214+00:00",
+        "lastListedAt": "2026-12-25T01:31:25.335214+00:00",
+        "lastDetailAt": "2026-12-25T01:31:25.335214+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -11833,7 +14283,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T13:01:15.921007+00:00",
-      "lastSeen": "2026-12-24T23:30:41.730681+00:00",
+      "lastSeen": "2026-12-25T01:30:57.214004+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -11844,9 +14294,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:30:41.730681+00:00",
-        "lastListedAt": "2026-12-24T23:30:41.730681+00:00",
-        "lastDetailAt": "2026-12-24T23:30:41.730681+00:00",
+        "checkedAt": "2026-12-25T01:30:57.214004+00:00",
+        "lastListedAt": "2026-12-25T01:30:57.214004+00:00",
+        "lastDetailAt": "2026-12-25T01:30:57.214004+00:00",
         "method": "post"
       },
       "identityEvidence": [],
@@ -13619,7 +16069,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T12:55:58.726040+00:00",
-      "lastSeen": "2026-12-24T23:26:29.416297+00:00",
+      "lastSeen": "2026-12-25T01:26:22.874646+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -13630,9 +16080,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:26:29.416297+00:00",
-        "lastListedAt": "2026-12-24T23:26:29.416297+00:00",
-        "lastDetailAt": "2026-12-24T23:26:29.416297+00:00",
+        "checkedAt": "2026-12-25T01:26:22.874646+00:00",
+        "lastListedAt": "2026-12-25T01:26:22.874646+00:00",
+        "lastDetailAt": "2026-12-25T01:26:22.874646+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -13717,7 +16167,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T12:55:23.465750+00:00",
-      "lastSeen": "2026-12-24T23:26:29.388249+00:00",
+      "lastSeen": "2026-12-25T01:26:22.852456+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -13728,9 +16178,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:26:29.388249+00:00",
-        "lastListedAt": "2026-12-24T23:26:29.388249+00:00",
-        "lastDetailAt": "2026-12-24T23:26:29.388249+00:00",
+        "checkedAt": "2026-12-25T01:26:22.852456+00:00",
+        "lastListedAt": "2026-12-25T01:26:22.852456+00:00",
+        "lastDetailAt": "2026-12-25T01:26:22.852456+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -16453,7 +18903,7 @@
       "stationText": "",
       "mentionedStations": [],
       "firstSeen": "2026-12-24T10:55:08.944782+00:00",
-      "lastSeen": "2026-12-24T23:26:29.444343+00:00",
+      "lastSeen": "2026-12-25T01:26:22.899953+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -16464,9 +18914,9 @@
       "availability": {
         "status": "listed",
         "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-24T23:26:29.444343+00:00",
-        "lastListedAt": "2026-12-24T23:26:29.444343+00:00",
-        "lastDetailAt": "2026-12-24T23:26:29.444343+00:00",
+        "checkedAt": "2026-12-25T01:26:22.899953+00:00",
+        "lastListedAt": "2026-12-25T01:26:22.899953+00:00",
+        "lastDetailAt": "2026-12-25T01:26:22.899953+00:00",
         "method": "post"
       },
       "identityEvidence": [
@@ -17488,8 +19938,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108107+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108107+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628938+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628938+00:00",
         "lastDetailAt": "2026-12-24T10:21:00.995329+00:00",
         "method": "search"
       },
@@ -17581,8 +20031,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108144+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108144+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628981+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628981+00:00",
         "lastDetailAt": "2026-12-24T10:11:01.667893+00:00",
         "method": "search"
       },
@@ -17775,8 +20225,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108805+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108805+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629807+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629807+00:00",
         "lastDetailAt": "2026-12-24T08:59:53.029658+00:00",
         "method": "search"
       },
@@ -24458,8 +26908,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:00:19.606014+00:00",
-        "lastListedAt": "2026-12-25T01:00:19.606014+00:00",
+        "checkedAt": "2026-12-25T01:20:29.630209+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.630209+00:00",
         "lastDetailAt": "2026-12-24T05:41:00.934114+00:00",
         "method": "search"
       },
@@ -28150,8 +30600,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.106600+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.106600+00:00",
+        "checkedAt": "2026-12-25T01:20:29.627352+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.627352+00:00",
         "lastDetailAt": "2026-12-24T03:10:53.188993+00:00",
         "method": "search"
       },
@@ -30311,8 +32761,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.109541+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.109541+00:00",
+        "checkedAt": "2026-12-25T01:20:29.630358+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.630358+00:00",
         "lastDetailAt": "2026-12-24T02:20:53.652095+00:00",
         "method": "search"
       },
@@ -30405,8 +32855,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:00:19.606107+00:00",
-        "lastListedAt": "2026-12-25T01:00:19.606107+00:00",
+        "checkedAt": "2026-12-25T01:20:29.630448+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.630448+00:00",
         "lastDetailAt": "2026-12-24T02:00:51.726554+00:00",
         "method": "search"
       },
@@ -40020,8 +42470,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.109264+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.109264+00:00",
+        "checkedAt": "2026-12-25T01:20:29.630308+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.630308+00:00",
         "lastDetailAt": "2026-12-24T14:40:47.894664+00:00",
         "method": "search"
       },
@@ -42627,8 +45077,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107832+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107832+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628664+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628664+00:00",
         "lastDetailAt": "2026-12-23T11:31:06.022079+00:00",
         "method": "search"
       },
@@ -50097,7 +52547,7 @@
     },
     {
       "id": "c3ce6e26d99547a2",
-      "contentFingerprint": "33867b765ad67fdf892694a997cb44687fd9c392b3b2ac2e54e487af99a8177e",
+      "contentFingerprint": "fc8d56edffcc1574e006d3b20a3d34e33ee66e0ac364d254f9f14b0f2a268acf",
       "url": "https://rent.591.com.tw/22562912",
       "sourceId": "591",
       "sourceName": "591",
@@ -50134,7 +52584,7 @@
         "雙連"
       ],
       "firstSeen": "2026-12-23T04:40:45.920027+00:00",
-      "lastSeen": "2026-12-24T23:10:50.937056+00:00",
+      "lastSeen": "2026-12-25T01:21:00.342095+00:00",
       "unavailable": false,
       "nonListing": false,
       "ambiguousPrice": false,
@@ -50156,11 +52606,11 @@
       "linkedListings": [],
       "availability": {
         "status": "listed",
-        "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108172+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108172+00:00",
-        "lastDetailAt": "2026-12-24T23:10:50.937056+00:00",
-        "method": "search"
+        "reason": "本次仍讀到刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:21:00.342095+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629011+00:00",
+        "lastDetailAt": "2026-12-25T01:21:00.342095+00:00",
+        "method": "detail"
       },
       "identityEvidence": [
         {
@@ -50169,11 +52619,11 @@
         },
         {
           "type": "same_text",
-          "key": "text:33867b765ad67fdf892694a997cb44687fd9c392b3b2ac2e54e487af99a8177e"
+          "key": "text:fc8d56edffcc1574e006d3b20a3d34e33ee66e0ac364d254f9f14b0f2a268acf"
         },
         {
           "type": "same_ad_except_price",
-          "key": "ad:1ca50af878a4fadc1aeea490fd20641e23d38fcb47727e54e5dcd7840736431a"
+          "key": "ad:c978439fc83f1a82eec10f9407bb8bdd6c7a6c24d6715b40e042663c2c72a43d"
         }
       ],
       "history": {
@@ -53283,8 +55733,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108395+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108395+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629246+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629246+00:00",
         "lastDetailAt": "2026-12-23T01:46:01.739974+00:00",
         "method": "search"
       },
@@ -55726,8 +58176,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108953+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108953+00:00",
+        "checkedAt": "2026-12-25T01:20:29.630028+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.630028+00:00",
         "lastDetailAt": "2026-12-25T00:50:31.527155+00:00",
         "method": "search"
       },
@@ -55838,8 +58288,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108981+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108981+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629968+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629968+00:00",
         "lastDetailAt": "2026-12-25T01:00:33.152936+00:00",
         "method": "search"
       },
@@ -55951,8 +58401,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108923+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108923+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629999+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629999+00:00",
         "lastDetailAt": "2026-12-25T00:50:46.518069+00:00",
         "method": "search"
       },
@@ -56066,8 +58516,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107151+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107151+00:00",
+        "checkedAt": "2026-12-25T01:20:29.627934+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.627934+00:00",
         "lastDetailAt": "2026-12-25T01:00:48.761855+00:00",
         "method": "search"
       },
@@ -59550,8 +62000,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107791+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107791+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628074+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628074+00:00",
         "lastDetailAt": "2026-12-23T23:10:57.285845+00:00",
         "method": "search"
       },
@@ -62713,8 +65163,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107109+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107109+00:00",
+        "checkedAt": "2026-12-25T01:20:29.627846+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.627846+00:00",
         "lastDetailAt": "2026-12-24T17:01:02.646029+00:00",
         "method": "search"
       },
@@ -86555,8 +89005,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108436+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108436+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629292+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629292+00:00",
         "lastDetailAt": "2026-12-25T00:10:50.751751+00:00",
         "method": "search"
       },
@@ -96424,11 +98874,11 @@
       "linkedListings": [],
       "availability": {
         "status": "listed",
-        "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:38.599846+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108717+00:00",
+        "reason": "本輪列表仍有刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:20:29.629715+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629715+00:00",
         "lastDetailAt": "2026-12-25T01:10:38.599846+00:00",
-        "method": "detail"
+        "method": "search"
       },
       "identityEvidence": [
         {
@@ -96829,8 +99279,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108836+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108836+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629837+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629837+00:00",
         "lastDetailAt": "2026-12-24T09:10:54.207174+00:00",
         "method": "search"
       },
@@ -103492,8 +105942,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107536+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107536+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628250+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628250+00:00",
         "lastDetailAt": "2026-12-24T00:00:49.605176+00:00",
         "method": "search"
       },
@@ -127013,8 +129463,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107717+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107717+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628620+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628620+00:00",
         "lastDetailAt": "2026-12-24T07:20:55.413370+00:00",
         "method": "search"
       },
@@ -159897,8 +162347,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107061+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107061+00:00",
+        "checkedAt": "2026-12-25T01:20:29.627736+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.627736+00:00",
         "lastDetailAt": "2026-12-18T17:00:50.627656+00:00",
         "method": "search"
       },
@@ -162496,8 +164946,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108672+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108672+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629521+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629521+00:00",
         "lastDetailAt": "2026-12-18T15:10:59.461307+00:00",
         "method": "search"
       },
@@ -167668,8 +170118,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107966+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107966+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628781+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628781+00:00",
         "lastDetailAt": "2026-12-24T05:10:55.759033+00:00",
         "method": "search"
       },
@@ -171156,8 +173606,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T00:00:27.165730+00:00",
-        "lastListedAt": "2026-12-25T00:00:27.165730+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629614+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629614+00:00",
         "lastDetailAt": "2026-12-24T16:50:45.828352+00:00",
         "method": "search"
       },
@@ -190172,8 +192622,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108059+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108059+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628886+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628886+00:00",
         "lastDetailAt": "2026-12-24T15:30:58.251556+00:00",
         "method": "search"
       },
@@ -197587,8 +200037,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.109084+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.109084+00:00",
+        "checkedAt": "2026-12-25T01:20:29.630150+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.630150+00:00",
         "lastDetailAt": "2026-12-24T14:30:48.358249+00:00",
         "method": "search"
       },
@@ -206871,8 +209321,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108260+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108260+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629099+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629099+00:00",
         "lastDetailAt": "2026-12-24T13:50:47.050224+00:00",
         "method": "search"
       },
@@ -210992,8 +213442,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107581+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107581+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628123+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628123+00:00",
         "lastDetailAt": "2026-12-24T13:09:22.825168+00:00",
         "method": "search"
       },
@@ -220139,8 +222589,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107917+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107917+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628706+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628706+00:00",
         "lastDetailAt": "2026-12-25T00:20:37.020602+00:00",
         "method": "search"
       },
@@ -254017,8 +256467,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T00:20:23.160126+00:00",
-        "lastListedAt": "2026-12-25T00:20:23.160126+00:00",
+        "checkedAt": "2026-12-25T01:20:29.630490+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.630490+00:00",
         "lastDetailAt": "2026-12-24T14:10:57.937384+00:00",
         "method": "search"
       },
@@ -260952,8 +263402,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108216+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108216+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629055+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629055+00:00",
         "lastDetailAt": "2026-12-24T02:50:52.119899+00:00",
         "method": "search"
       },
@@ -261088,8 +263538,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T00:10:21.596033+00:00",
-        "lastListedAt": "2026-12-25T00:10:21.596033+00:00",
+        "checkedAt": "2026-12-25T01:20:29.630408+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.630408+00:00",
         "lastDetailAt": "2026-12-24T04:49:20.626742+00:00",
         "method": "search"
       },
@@ -278806,8 +281256,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108350+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108350+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629201+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629201+00:00",
         "lastDetailAt": "2026-12-14T10:41:04.858980+00:00",
         "method": "search"
       },
@@ -281477,8 +283927,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107241+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107241+00:00",
+        "checkedAt": "2026-12-25T01:20:29.627975+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.627975+00:00",
         "lastDetailAt": "2026-12-24T21:00:49.445750+00:00",
         "method": "search"
       },
@@ -303863,8 +306313,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107625+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107625+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628574+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628574+00:00",
         "lastDetailAt": "2026-12-24T23:20:59.554762+00:00",
         "method": "search"
       },
@@ -318725,8 +321175,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108539+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108539+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629381+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629381+00:00",
         "lastDetailAt": "2026-12-25T00:00:40.795802+00:00",
         "method": "search"
       },
@@ -352361,8 +354811,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108029+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108029+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628752+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628752+00:00",
         "lastDetailAt": "2026-12-24T21:50:51.869317+00:00",
         "method": "search"
       },
@@ -352490,8 +354940,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107873+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107873+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628527+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628527+00:00",
         "lastDetailAt": "2026-12-23T11:41:06.327307+00:00",
         "method": "search"
       },
@@ -353744,8 +356194,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107340+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107340+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628490+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628490+00:00",
         "lastDetailAt": "2026-12-23T23:50:48.298674+00:00",
         "method": "search"
       },
@@ -354526,8 +356976,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107761+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107761+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628445+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628445+00:00",
         "lastDetailAt": "2026-12-24T07:51:01.095124+00:00",
         "method": "search"
       },
@@ -355461,8 +357911,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108879+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108879+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629881+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629881+00:00",
         "lastDetailAt": "2026-12-24T16:21:00.422605+00:00",
         "method": "search"
       },
@@ -358884,8 +361334,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107390+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107390+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628198+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628198+00:00",
         "lastDetailAt": "2026-12-24T12:10:57.938382+00:00",
         "method": "search"
       },
@@ -362186,8 +364636,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108584+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108584+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629426+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629426+00:00",
         "lastDetailAt": "2026-12-07T15:00:53.536090+00:00",
         "method": "search"
       },
@@ -375621,8 +378071,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107433+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107433+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628401+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628401+00:00",
         "lastDetailAt": "2026-12-24T07:10:58.322650+00:00",
         "method": "search"
       },
@@ -379936,7 +382386,7 @@
         "status": "page_missing",
         "reason": "原物件頁回應404，連結待確認",
         "checkedAt": "2026-12-15T03:20:49.214506+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107288+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628024+00:00",
         "lastDetailAt": "2026-12-15T03:20:49.214506+00:00",
         "method": "detail"
       },
@@ -389031,8 +391481,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108628+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108628+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629476+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629476+00:00",
         "lastDetailAt": "2026-12-14T20:01:03.945142+00:00",
         "method": "search"
       },
@@ -393468,8 +395918,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107669+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107669+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628355+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628355+00:00",
         "lastDetailAt": "2026-12-24T11:40:51.362240+00:00",
         "method": "search"
       },
@@ -431493,8 +433943,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108483+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108483+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629337+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629337+00:00",
         "lastDetailAt": "2026-12-03T16:11:00.883947+00:00",
         "method": "search"
       },
@@ -441381,8 +443831,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.109038+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.109038+00:00",
+        "checkedAt": "2026-12-25T01:20:29.630105+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.630105+00:00",
         "lastDetailAt": "2026-12-24T23:38:44.753158+00:00",
         "method": "search"
       },
@@ -446271,7 +448721,7 @@
         "status": "page_missing",
         "reason": "原物件頁回應404，連結待確認",
         "checkedAt": "2026-12-04T01:15:15.596500+00:00",
-        "lastListedAt": "2026-12-25T00:00:27.165661+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629566+00:00",
         "lastDetailAt": "2026-12-04T01:15:15.596500+00:00",
         "method": "detail"
       },
@@ -477054,8 +479504,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108305+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108305+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629144+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629144+00:00",
         "lastDetailAt": "2026-12-12T20:40:49.717544+00:00",
         "method": "search"
       },
@@ -479522,11 +481972,11 @@
       "linkedListings": [],
       "availability": {
         "status": "listed",
-        "reason": "本次仍讀到刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:53.758162+00:00",
-        "lastListedAt": "2026-12-25T01:00:19.606216+00:00",
+        "reason": "本輪列表仍有刊登，可租狀態需確認",
+        "checkedAt": "2026-12-25T01:20:29.630251+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.630251+00:00",
         "lastDetailAt": "2026-12-25T01:10:53.758162+00:00",
-        "method": "detail"
+        "method": "search"
       },
       "identityEvidence": [
         {
@@ -484428,8 +486878,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107479+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107479+00:00",
+        "checkedAt": "2026-12-25T01:20:29.628309+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.628309+00:00",
         "lastDetailAt": "2026-12-24T14:00:49.751321+00:00",
         "method": "search"
       },
@@ -486386,8 +488836,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.106998+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.106998+00:00",
+        "checkedAt": "2026-12-25T01:20:29.627796+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.627796+00:00",
         "lastDetailAt": "2026-12-01T06:21:04.142590+00:00",
         "method": "search"
       },
@@ -560269,8 +562719,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.108761+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.108761+00:00",
+        "checkedAt": "2026-12-25T01:20:29.629761+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.629761+00:00",
         "lastDetailAt": "2026-12-25T00:30:47.944500+00:00",
         "method": "search"
       },
@@ -592662,8 +595112,8 @@
       "availability": {
         "status": "listed",
         "reason": "本輪列表仍有刊登，可租狀態需確認",
-        "checkedAt": "2026-12-25T01:10:25.107196+00:00",
-        "lastListedAt": "2026-12-25T01:10:25.107196+00:00",
+        "checkedAt": "2026-12-25T01:20:29.627889+00:00",
+        "lastListedAt": "2026-12-25T01:20:29.627889+00:00",
         "lastDetailAt": "2026-12-25T00:40:37.545842+00:00",
         "method": "search"
       },
@@ -1080372,7 +1082822,7 @@
   "collector": {
     "state": "ready",
     "message": "雲端依序更新：591 每 10 分鐘，Facebook 每 2 小時。",
-    "lastAttemptAt": "2026-12-25T01:10:08.953165+00:00",
-    "lastSuccessAt": "2026-12-25T01:10:55.709805+00:00"
+    "lastAttemptAt": "2026-12-25T01:21:02.464723+00:00",
+    "lastSuccessAt": "2026-12-25T01:35:49.217253+00:00"
   }
 }
