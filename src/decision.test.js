@@ -26,6 +26,30 @@ test('strict utilities distinguishes unknown from a known different tariff',()=>
 test('monthly sorting includes disclosed management',()=>{
   assert.deepEqual(sorted([{id:'a',rent:12000,managementFee:2000},{id:'b',rent:13000,managementFee:0}],'monthly').map(x=>x.id),['b','a']);
 });
+test('station sort preserves eligibility, station rank, utility preferences and distance precedence',()=>{
+  const base={assessment:{status:'match'},station:{rank:0,focus:{meters:500}},firstSeen:'2026-11-01T00:00:00Z',electric:'台電'};
+  const homes=Object.freeze([
+    {...base,id:'pending',assessment:{status:'pending'},water:'台水',washingMachine:'獨立專用'},
+    {...base,id:'secondary',station:{rank:1,focus:{meters:20}},water:'台水'},
+    {...base,id:'metered',electricRate:6},
+    {...base,id:'farther'},
+    {...base,id:'closer',station:{rank:0,focus:{meters:300}}},
+    {...base,id:'water',water:'台水'},
+    {...base,id:'washer',washingMachine:'獨立專用'},
+  ]);
+  assert.deepEqual(sorted(homes,'station').map(x=>x.id),['washer','water','closer','farther','metered','secondary','pending']);
+  assert.deepEqual(sorted(homes,'utilities').map(x=>x.id),['secondary','water','metered','farther','closer','washer','pending']);
+  assert.equal(homes[0].id,'pending');
+});
+test('latest and changes sorts are stable and preserve the original home references',()=>{
+  const a={firstSeen:'2026-11-03T02:00:00Z',lastChangedAt:'2026-11-06T03:00:00Z'};
+  const b={firstSeen:'2026-11-04T01:00:00Z'};
+  const c={firstSeen:'2026-11-04T09:00:00+08:00'};
+  const items=[a,b,c];
+  assert.deepEqual(sorted(items,'latest'),[b,c,a]);
+  assert.deepEqual(sorted(items,'changes'),[a,b,c]);
+  assert.equal(sorted(items,'latest')[0],b);
+});
 
 test('all advertised base rent options above budget are excluded, not merely pending',()=>{
   const item={district:'中山區',kind:'獨立套房',rent:null,rentMin:23800,rentMax:25800,ambiguousPrice:true};

@@ -27,11 +27,6 @@ export function questions(item) {
   return values;
 }
 
-export function advantages(item) {
-  const station=stationProfile(item);
-  return [station.focus?.meters<=800?`${station.origin}站附近（直線參考）`:station.method==='text_only'&&station.origin?`原文提及${station.origin}站`:null, item.water === '台水' && item.electric === '台電' ? '台水台電' : item.electric === '台電' && '台電計費', item.subsidy === '可租補' && '可租補'].filter(Boolean);
-}
-
 export function inquiry(item) {
   const missing = questions(item);
   return `您好，想詢問「${item.title}」是否還能看房？我們想找大同／中山的獨立套房。請問月租 ${money(item.rent)} 元是否為補助前價格、含哪些費用？${missing.length ? `也想確認：${missing.join('、')}。` : ''}請問是否接受兩人入住，以及方便看房的時間？謝謝。\n${item.url}`;
