@@ -2,7 +2,8 @@ import {stationProfile} from './metro.js';
 import {monthlyCost,costUncertain} from './costs.js';
 export const defaults = { districts: ['大同區', '中山區'], budget: 18000, kind: '獨立套房', subsidy: true, utilities: false, taipower:true, washer:false, noRoof:true, totalBudget:true, nearby:false, query: '' };
 export const money = value => value == null ? '租金待確認' : Number(value).toLocaleString('zh-TW');
-export const date = value => value ? new Intl.DateTimeFormat('zh-TW', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Taipei' }).format(new Date(value)) : '尚未更新';
+const dateFormat = new Intl.DateTimeFormat('zh-TW', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Taipei' });
+export const date = value => value ? dateFormat.format(new Date(value)) : '尚未更新';
 export function assess(item, filters) {
   const no = [], pending = [];
   if (item.unavailable) no.push('已出租或下架');
@@ -14,7 +15,8 @@ export function assess(item, filters) {
   else if (item.rent > filters.budget) no.push('超出租金上限');
   if(item.rent==null&&Number.isFinite(item.rentMin)&&item.rentMin>filters.budget)no.push('刊登最低原租金已超過預算');
   if(filters.totalBudget) {
-    if(monthlyCost(item)!=null&&monthlyCost(item)>filters.budget)no.push('租金加已知固定月費超過預算');
+    const monthly=monthlyCost(item);
+    if (monthly!=null && monthly>filters.budget) no.push('租金加已知固定月費超過預算');
     if(costUncertain(item))pending.push('固定月費待確認');
   }
   if(filters.washer&&item.washingMachine!=='獨立專用') {
@@ -39,24 +41,33 @@ export function assess(item, filters) {
   if (item.ambiguousPrice) pending.push('價格條件待確認');
   return { status: no.length ? 'excluded' : pending.length ? 'pending' : 'match', reasons: [...no, ...pending] };
 }
+
+const ranks={match:0,pending:1,excluded:2};
+const comfort=x=>Number(x.electric==='台電')*8+Number(x.washingMachine==='獨立專用')*3+Number(x.water==='台水')*2-Number(Number.isFinite(x.electricRate))*8;
+
 export function sorted(items, sort) {
-  return [...items].sort((a, b) => {
-    const rank = x => ({match:0,pending:1,excluded:2}[x.assessment?.status] ?? 1);
-    if (['station','utilities'].includes(sort) && rank(a)!==rank(b)) return rank(a)-rank(b);
-    if(sort==='station') {
-      const first=a.station || stationProfile(a),second=b.station || stationProfile(b);
-      if(first.rank!==second.rank)return first.rank-second.rank;
-      const comfort=x=>Number(x.electric==='台電')*8+Number(x.washingMachine==='獨立專用')*3+Number(x.water==='台水')*2-Number(Number.isFinite(x.electricRate))*8;
-      if(comfort(a)!==comfort(b))return comfort(b)-comfort(a);
-      if(first.focus&&second.focus&&first.focus.meters!==second.focus.meters)return first.focus.meters-second.focus.meters;
+  if (sort === 'monthly') return [...items].sort((a,b)=>(monthlyCost(a) ?? Infinity) - (monthlyCost(b) ?? Infinity));
+  if (sort === 'rent') return [...items].sort((a,b)=>(a.rent ?? Infinity) - (b.rent ?? Infinity));
+
+  // Parse timestamps and compute station distances at most once per home per sort.
+  const ranked=sort==='station' || sort==='utilities';
+  const keys=items.map(item=>({
+    item,
+    time:+new Date(sort==='changes' ? item.lastChangedAt || item.firstSeen : item.firstSeen),
+    rank:ranked ? ranks[item.assessment?.status] ?? 1 : 0,
+    station:sort==='station' ? item.station || stationProfile(item) : null,
+    comfort:sort==='station' ? comfort(item) : 0,
+    utility:Number(ranked && item.water==='台水' && item.electric==='台電'),
+  }));
+  keys.sort((a,b)=>{
+    if (a.rank!==b.rank) return a.rank-b.rank;
+    if (sort==='station') {
+      if (a.station.rank!==b.station.rank) return a.station.rank-b.station.rank;
+      if (a.comfort!==b.comfort) return b.comfort-a.comfort;
+      const first=a.station.focus, second=b.station.focus;
+      if (first && second && first.meters!==second.meters) return first.meters-second.meters;
     }
-    if (['station', 'utilities'].includes(sort)) {
-      const utility = x => Number(x.water === '台水' && x.electric === '台電');
-      if (utility(a) !== utility(b)) return utility(b) - utility(a);
-    }
-    if (sort === 'changes') return new Date(b.lastChangedAt || b.firstSeen) - new Date(a.lastChangedAt || a.firstSeen);
-    if (sort === 'monthly') return (monthlyCost(a) ?? Infinity) - (monthlyCost(b) ?? Infinity);
-    if (sort === 'rent') return (a.rent ?? Infinity) - (b.rent ?? Infinity);
-    return new Date(b.firstSeen) - new Date(a.firstSeen);
+    return b.utility-a.utility || b.time-a.time;
   });
+  return keys.map(x=>x.item);
 }
